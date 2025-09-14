@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/ws5/css/edu.css" type="text/css"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events"
+	xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+	<head><w2:type>DEFAULT</w2:type>
+		<w2:buildDate />
+		<xf:model>
+			<xf:instance>
+				<data xmlns=""/>
+			</xf:instance>
+			<w2:dataCollection>
+				<w2:dataList id="userDataList" baseNode="list" style="" repeatNode="map" valueAttribute="">
+					<w2:columnInfo>
+						<w2:column id="name" name="name" dataType="text"></w2:column>
+						<w2:column id="married" name="married" dataType="text"></w2:column>
+						<w2:column id="birthday" name="birthday" dataType="text"></w2:column>
+						<w2:column id="gender" name="gender" dataType="text"></w2:column>
+						<w2:column id="gugun" name="gugun" dataType="text"></w2:column>
+						<w2:column id="work" name="work" dataType="text"></w2:column>
+						<w2:column id="height" name="height" dataType="text"></w2:column>
+						<w2:column id="weight" name="weight" dataType="text"></w2:column>
+						<w2:column id="info" name="info" dataType="text"></w2:column>
+						<w2:column dataType="text" id="genderImg" name="genderImg"></w2:column>
+						<w2:column dataType="text" name="bm" id="bm"></w2:column>
+						<w2:column dataType="text" id="rdo" name="rdo"></w2:column>
+						<w2:column dataType="text" id="chk" name="checkbox"></w2:column>
+					</w2:columnInfo>
+				</w2:dataList>
+				<w2:dataList id="codeList_gender" baseNode="list" style="" repeatNode="map" valueAttribute="">
+					<w2:columnInfo>
+						<w2:column id="label" name="label" dataType="text"></w2:column>
+						<w2:column id="value" name="value" dataType="text"></w2:column>
+					</w2:columnInfo>
+					<w2:data xmlns="" use="true">
+						<w2:row>
+							<label><![CDATA[남자]]></label>
+							<value><![CDATA[M]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[여자]]></label>
+							<value><![CDATA[F]]></value>
+						</w2:row>
+					</w2:data>
+				</w2:dataList>
+				<w2:dataList id="checkcomboBox" baseNode="list" style="" repeatNode="map" valueAttribute="">
+					<w2:columnInfo>
+						<w2:column id="label" name="label" dataType="text"></w2:column>
+						<w2:column id="value" name="value" dataType="text"></w2:column>
+					</w2:columnInfo>
+					<w2:data xmlns="" use="true">
+						<w2:row>
+							<label><![CDATA[가수]]></label>
+							<value><![CDATA[1]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[MC]]></label>
+							<value><![CDATA[2]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[개그맨]]></label>
+							<value><![CDATA[3]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[탤런트]]></label>
+							<value><![CDATA[4]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[영화배우]]></label>
+							<value><![CDATA[5]]></value>
+						</w2:row>
+					</w2:data>
+				</w2:dataList>
+				<w2:dataList id="zipCodeData" baseNode="list" style="" repeatNode="map" valueAttribute="">
+					<w2:columnInfo>
+						<w2:column id="label" name="label" dataType="text"></w2:column>
+						<w2:column id="value" name="value" dataType="text"></w2:column>
+					</w2:columnInfo>
+					<w2:data xmlns="" use="true">
+						<w2:row>
+							<label><![CDATA[강남구]]></label>
+							<value><![CDATA[1]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[강동구]]></label>
+							<value><![CDATA[2]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[강북구]]></label>
+							<value><![CDATA[3]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[강서구]]></label>
+							<value><![CDATA[4]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[관악구]]></label>
+							<value><![CDATA[5]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[광진구]]></label>
+							<value><![CDATA[6]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[구로구]]></label>
+							<value><![CDATA[7]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[금천구]]></label>
+							<value><![CDATA[8]]></value>
+						</w2:row>
+					</w2:data>
+				</w2:dataList></w2:dataCollection>
+			<xf:submission id="getUserData" ref="" target='data:json,["userDataList",{"id":"userDataList","key":"data"}]' action="/sample/compList/data/gridViewData.json" method="post"
+				mediatype="application/json" encoding="UTF-8" instance="" replace="" errorHandler="" customHandler="" mode="asynchronous"
+				processMsg="" ev:submitdone="" ev:submit="" ev:submiterror="">
+			</xf:submission>
+		</xf:model>
+		<style type="text/css"><![CDATA[
+			.w2grid nobr { padding:0px;}
+			
+			/* gridView의 button css */
+			.w2grid td.redBtn{padding:2px 4px;}
+			.w2grid .redBtn button{max-height:30px; background:#f62b2b;color:#fff; border:1px solid #df0909; border-radius: 2px;  cursor: pointer;width:100%;}
+			.w2grid .redBtn button:hover{border:1px solid #b30808; background-color: #e40a0a;}
+			
+			/* gridVeiw의 체중 그래프 관련 css start*/
+			.obesity_box {  position:relative; }
+			.obesity_box span { display: block; position: absolute; top: 3px; z-index: 99; width: 2px; height: 22px; background-color:red;; }
+			.obesity_bar {position:relative;}
+			.obesity_bar ul { padding: 10px 6px; overflow: hidden;margin:0px;}
+			.obesity_bar ul li { float: left;  font-size: 11px; list-style-type: none;text-align:left;}
+			.obesity_bar ul li em { font-size: 10px; color: #777;}
+			.obesity_bar ul li .lv1 { width:  100px; border: 1px solid #719bb6; background: #7da4bd; color: #e5edf2;text-align: center; }
+			.obesity_bar ul li .lv2 { width:  45px; border: 1px solid #4d74cd; background: #557cd5; color: #dde5f7;text-align: center; }
+			.obesity_bar ul li .lv3 { width:  20px; border: 1px solid #6c6ec6; background: #787ad6; color: #e4e4f7;text-align: center; }	
+			.obesity_bar ul li .lv4 { width:  50px; border: 1px solid #ac6dc9; background: #ba78d9; color: #f1e4f7;text-align: center; }
+			.obesity_bar ul li .lv5 { width: 100px; border: 1px solid #ec4d5e; background: #f85264; color: #fedce0;text-align: center; }
+			/* gridVeiw의 체중 그래프 관련 css end*/
+		 ]]></style>
+		<script type="javascript" lazy="false"><![CDATA[
+	imports("uiplugin.popup"); 
+	var eduObj = {
+		"F" : "/ws5/img/female.png",
+		"M" : "/ws5/img/male.png",
+		fn_getImgTag : function(tmpValue) {
+			return "<img src='" + this[tmpValue]
+					+ "' width='24px' height='24px'/>";
+		},
+		var_expBarStr : '<div class="obesity_box">'
+			+ '<div class="obesity_bar" id="user_bmi_graph">' + '<ul>'
+			+ '<li><div class="lv1">저체중</div><em>BMI</em></li>'
+			+ '<li><div class="lv2">정상</div><em>18.5</em></li>'
+			+ '<li><div class="lv3">과</div><em>23</em></li>'
+			+ '<li><div class="lv4">비만</div><em>25</em></li>'
+			+ '<li><div class="lv5">고도</div><em>30</em></li>' + '</ul>'
+			+ '</div>'
+	};
+
+	eduObj.fn_expBMI = function(height, weight) {
+		var w = parseInt(weight);
+		var h = parseInt(height) / 100;
+		var bmi = w / (h * h);
+		return bmi.toFixed(2);
+	};
+
+	eduObj.fn_expBar = function(height, weight) {
+		var bmi = eduObj.fn_expBMI(height, weight);
+		var left = parseFloat(bmi) * 10 + 12 - 85;
+		var bar = eduObj.var_expBarStr + '<span style="left: ' + left
+				+ 'px;"></span>' + '</div>';
+		return bar;
+	};
+
+	eduObj.fn_calculateBM = function(row, col, value) {
+		var dataObj = userDataList.getRowJSON(row);
+
+		var gender = dataObj.gender;
+		var weight = parseInt(dataObj.weight);
+		var height = parseInt(dataObj.height);
+
+		var date = new Date();
+		var curYear = date.getFullYear();
+		var birth = dataObj.birthday;
+		var age = parseInt(curYear) - parseInt(birth.substr(0, 4)) + 1;
+
+		var bm = 0;
+		if (gender == "M") {
+			//66.47+(13.75 x 체중)+(5 x 키) - (6.76 x 나이)
+			bm = 66.47 + (13.75 * weight) + (5 * height) - (6.76 * age);
+		} else if (gender == "F") {
+			//655.1+(9.56 x 체중)+(1.85 x 키) - (4.68 x 나이)
+			bm = 655.1 + (9.56 * weight) + (1.85 * height) - (4.68 * age);
+		}
+		userDataList.setCellData(row, col, bm.toFixed(2) + " kal");
+	};
+
+	eduObj.fn_setHeight = function(value) {
+		return value + " cm";
+	};
+
+	eduObj.fn_setWeight = function(value) {
+		return value + " kg";
+	};
+
+	eduObj.fn_gvSetGenderIcon = function(value, formattedValue, rowIdx, colIdx) {
+		var genderValue = userDataList.getCellData(rowIdx, "gender");
+		return eduObj.fn_getImgTag(genderValue);
+	};
+
+	edu.gridView1_oncellclick = function(row, col) {
+		var colID = gridView1.getColumnID(col);
+		var colType = gridView1.getColumnType(col);
+
+		var name = userDataList.getCellData(row, "name");
+		var str = encodeURIComponent(name);
+		var documentURL = "";
+
+		if (colType == "button") {
+			documentURL = "http://people.search.naver.com/search.naver?sm=&where=people_profile&ie=utf8&query="
+					+ str;
+			window.open( documentURL, name, "width=500,height=500,top=100,left=500");
+
+		} else if (colType == "link") {
+			documentURL = "http://people.search.naver.com/search.naver?sm=&where=people_news&ie=utf8&query="
+					+ str + "&sort=1&photo=1";
+			window.open(documentURL, name, "width=500,height=500,top=100,left=500");
+
+		}
+
+	};
+
+	edu.onpageload = function() {
+		$w.executeSubmission("getUserData");
+	};
+
+	edu.onpageunload = function() {
+		eduObj = null;
+	};
+]]></script>
+	</head>
+	<body ev:onpageload="edu.onpageload" ev:onpageunload="edu.onpageunload">
+		<xf:group id="" style='' class="wrapper">
+			<xf:group id="group4" style="padding: 10px;"
+				class="section_title">
+				<w2:textbox id="section" style=""
+					label="WebSquare에서 그리드뷰는 웹 개발에 가장 비중있게 사용되는 컴포넌트이다. &lt;br/&gt;스프레드시트처럼 사용자에게 다량의 데이터를 이해하기 쉽고 효과적으로 표현하는데 사용된다. &lt;br/&gt;행과 열을 정의하여 그리드를 표현하며 헤더, 바디, 풋터를 설정하여 활용할 수 있다.&lt;br/&gt;( source : 06_01.xml )">
+				</w2:textbox>
+			</xf:group>
+			<w2:gridView id="gridView1" dataList="userDataList"
+				style="height:300px;" scrollByColumn="false" fixedColumn="3"
+				ev:oncellclick="edu.gridView1_oncellclick" visibleRowNum="5"
+				rowStatusVisible="" rowStatusHeaderValue="" rowNumVisible="true"
+				rowNumHeaderValue="No">
+				<w2:header id="header1" style="">
+					<w2:row id="row3" style="">
+						<w2:column blockSelect="false" id="column142"
+							style="height:30px;" hidden="false" width="50"
+							inputType="checkbox" displayMode="label" value="">
+						</w2:column>
+						<w2:column blockSelect="false" id="column141"
+							style="height:30px;" hidden="false" width="49" inputType="text"
+							displayMode="label" value="성별">
+						</w2:column>
+						<w2:column id="column17" style="height:30px;"
+							inputType="text" width="70" value="이름" colSpan="" rowSpan=""
+							sortable="">
+						</w2:column>
+						<w2:column id="column82" style="height:31px;"
+							inputType="text" width="50" value="상세" colSpan="2" rowSpan="">
+						</w2:column>
+						<w2:column id="column50" style="height:30px;"
+							inputType="text" width="50" value="선택" colSpan="" rowSpan="">
+						</w2:column>
+						<w2:column blockSelect="false" id="column128"
+							style="height:30px;" inputType="text" width="210" colSpan="3"
+							rowSpan="" value="결혼여부">
+						</w2:column>
+						<w2:column id="column39" style="height:30px;"
+							inputType="text" width="90" value="지역구" colSpan="" rowSpan="">
+						</w2:column>
+						<w2:column id="column16" style="height:30px;"
+							inputType="text" width="90" value="생년월일" colSpan="" rowSpan=""
+							sortable="">
+						</w2:column>
+						<w2:column id="column15" style="height:30px;"
+							inputType="text" width="70" value="성별" colSpan="" rowSpan=""
+							sortable="" sortLabel="true">
+						</w2:column>
+						<w2:column id="column14" style="height:30px;"
+							inputType="text" width="120" value="직업" colSpan="" rowSpan="">
+						</w2:column>
+						<w2:column id="column97" style="height:30px;"
+							inputType="text" width="120" value="설명" colSpan="" rowSpan="">
+						</w2:column>
+						<w2:column id="column13" style="height:30px;"
+							inputType="text" width="65" value="키" colSpan="" rowSpan="">
+						</w2:column>
+						<w2:column id="column20" style="height:30px;"
+							width="65" inputType="text" value="몸무게" colSpan="" rowSpan="">
+						</w2:column>
+						<w2:column id="column92" style="height:30px;"
+							inputType="text" width="70" value="비만도&lt;br/&gt;(BMI)"
+							colSpan="" rowSpan="">
+						</w2:column>
+						<w2:column id="column107" style="height:30px;"
+							inputType="text" width="340" value="비만도 그래프" colSpan=""
+							rowSpan="">
+						</w2:column>
+						<w2:column id="column111" style="height:30px;"
+							inputType="text" width="108" value="기초대사량" colSpan=""
+							rowSpan="">
+						</w2:column>
+					</w2:row>
+					<w2:row id="row5" style="">
+						<w2:column id="column72"
+							style="background:#c3d5e3;" width="50" inputType="text"
+							value="checkbox">
+						</w2:column>
+						<w2:column id="column71"
+							style="background:#c3d5e3;" width="49" inputType="text"
+							value="image">
+						</w2:column>
+						<w2:column id="column70"
+							style="background:#c3d5e3;" width="70" inputType="text"
+							value="link" sortable="false">
+						</w2:column>
+						<w2:column id="column84"
+							style="background:#c3d5e3;height:35px;" inputType="text"
+							width="50" value="button" colSpan="2" rowSpan="">
+						</w2:column>
+						<w2:column id="column80"
+							style="background:#c3d5e3;" width="50" inputType="text"
+							value="vertical &lt;br/&gt;radio">
+						</w2:column>
+						<w2:column blockSelect="false" id="column130"
+							style="height:35px;background:#c3d5e3;" inputType="text"
+							width="140" colSpan="2" rowSpan=""
+							value="horizontal&lt;br/&gt;radio">
+						</w2:column>
+						<w2:column blockSelect="false" id="column140"
+							style="height:35px;background:#c3d5e3;" inputType="text"
+							width="70" value="H Radio&lt;br/&gt;value">
+						</w2:column>
+						<w2:column id="column66"
+							style="background:#c3d5e3;" width="90" inputType="text"
+							value="autoComplete">
+						</w2:column>
+						<w2:column id="column65"
+							style="background:#c3d5e3;" width="90" inputType="text"
+							value="calendar">
+						</w2:column>
+						<w2:column id="column64"
+							style="background:#c3d5e3;" width="70" inputType="text"
+							value="select">
+						</w2:column>
+						<w2:column id="column63"
+							style="background:#c3d5e3;" width="120" inputType="text"
+							value="checkcombobox">
+						</w2:column>
+						<w2:column id="column99"
+							style="background:#c3d5e3;" inputType="text" width="120"
+							value="textarea">
+						</w2:column>
+						<w2:column id="column62"
+							style="background:#c3d5e3;height:35px;" width="140"
+							inputType="text" value="displayFormatter" colSpan="2"
+							rowSpan="">
+						</w2:column>
+						<w2:column id="column94"
+							style="background:#c3d5e3;" inputType="text" width="70"
+							value="user&lt;br/&gt;expression 1">
+						</w2:column>
+						<w2:column id="column109"
+							style="background:#c3d5e3;" inputType="text" width="340"
+							value="user expression 2">
+						</w2:column>
+						<w2:column id="column113"
+							style="background:#c3d5e3;" inputType="text" width="108"
+							value="textImage">
+						</w2:column>
+					</w2:row>
+				</w2:header>
+				<w2:gBody id="gBody1" style="">
+					<w2:row id="row2" style="">
+						<w2:column id="chk" style="height:40px;"
+							width="50" inputType="checkbox" defaultValue="0">
+						</w2:column>
+						<w2:column id="genderImg" imageHeight=""
+							style="height:40px;" width="49" inputType="text" imageWidth=""
+							customFormatter="eduObj.fn_gvSetGenderIcon"
+							displayFormatter="">
+						</w2:column>
+						<w2:column id="name" style="height:40px;"
+							width="70" inputType="link">
+						</w2:column>
+						<w2:column id="btn" style="height:40px;"
+							inputType="button" width="50" defaultValue=""
+							value="상세&lt;br/&gt;보기">
+						</w2:column>
+						<w2:column width="50" inputType="button"
+							style="height:40px;" id="btn2" blockSelect="false"
+							displayMode="label" class="redBtn" value="상세">
+						</w2:column>
+						<w2:column id="rdo" style="height:40px;"
+							inputType="radio" width="50">
+						</w2:column>
+						<w2:column blockSelect="false" id="marriedY"
+							style="height:40px;" inputType="radio" width="70"
+							groupName="married" groupValue="Y">
+						</w2:column>
+						<w2:column blockSelect="false" id="marriedN"
+							style="height:40px;" inputType="radio" width="70"
+							groupName="married" groupValue="N">
+						</w2:column>
+						<w2:column blockSelect="false" id="married"
+							style="height:40px;" inputType="text" width="70">
+						</w2:column>
+						<w2:column id="gugun" style="height:40px;"
+							inputType="autoComplete" width="70" submenuSize="auto"
+							dataType="">
+							<w2:choices>
+								<w2:itemset
+									nodeset="data:zipCodeData">
+									<w2:label ref="label"></w2:label>
+									<w2:value ref="value"></w2:value>
+								</w2:itemset>
+							</w2:choices>
+						</w2:column>
+						<w2:column id="birthday" style="height:40px;"
+							width="100" inputType="calendar" dataType="" customFormatter=""
+							dateValidCheck="true">
+						</w2:column>
+						<w2:column id="gender" dataType="own"
+							style="height:40px;" chooseOption="" width="70"
+							inputType="select" allOption="" customFormatter="">
+							<w2:choices>
+								<w2:itemset
+									nodeset="data:codeList_gender">
+									<w2:label ref="label"></w2:label>
+									<w2:value ref="value"></w2:value>
+								</w2:itemset>
+							</w2:choices>
+						</w2:column>
+						<w2:column id="work" style="height:40px;"
+							width="70" inputType="checkcombobox" separator=",">
+							<w2:choices>
+								<w2:itemset
+									nodeset="data:checkcomboBox">
+									<w2:label ref="label"></w2:label>
+									<w2:value ref="value"></w2:value>
+								</w2:itemset>
+							</w2:choices>
+						</w2:column>
+						<w2:column id="info" style="height:40px;"
+							inputType="textarea" width="120">
+						</w2:column>
+						<w2:column id="height" applyFormat=""
+							dataType="number" style="height:40px;" inputType="text"
+							width="65" displayFormatter="eduObj.fn_setHeight"
+							importFormatter="">
+						</w2:column>
+						<w2:column id="weight" applyFormat=""
+							dataType="number" style="height:40px;" width="65"
+							inputType="text" displayFormatter="eduObj.fn_setWeight">
+						</w2:column>
+						<w2:column id="bmi" style="height:40px;"
+							inputType="expression" width="70"
+							expression="eduObj.fn_expBMI(display('height'),display('weight'))"
+							customFormatter="">
+						</w2:column>
+						<w2:column id="bar" style="height:40px;"
+							inputType="expression" width="340"
+							expression="eduObj.fn_expBar(display('height'), display('weight'))">
+						</w2:column>
+						<w2:column id="bm" style="height:40px;"
+							inputType="textImage" width="108" dataType=""
+							imageSrc="/ws5/img/calculator.png"
+							imageClickFunction="eduObj.fn_calculateBM" readOnly="true"
+							displayFormat="" displayType="" viewType="icon" imageWidth="16"
+							imageHeight="16">
+						</w2:column>
+					</w2:row>
+				</w2:gBody>
+			</w2:gridView>
+		</xf:group>
+	</body>
+</html>

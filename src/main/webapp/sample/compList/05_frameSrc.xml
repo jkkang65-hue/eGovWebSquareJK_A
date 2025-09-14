@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events"
+	xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+	<head><w2:type>DEFAULT</w2:type>
+		<w2:buildDate />
+		<xf:model>
+			<xf:instance>
+				<data xmlns=""></data>
+			</xf:instance>
+		</xf:model>
+		<script type="javascript" lazy="false"><![CDATA[ ]]></script>
+	</head>
+	<body>
+	<xf:group id="" style="padding:6px;"><xf:trigger id="w_trigger1" style="width:100px;height:20px;margin-right:10px;" type="button">
+			<xf:label>조회</xf:label>
+		</xf:trigger><xf:trigger id="w_trigger2" style="width:100px;height:20px;margin-right:10px;" type="button">
+			<xf:label>삭제</xf:label>
+		</xf:trigger><xf:trigger id="w_trigger3" style="width:100px;height:20px;margin-right:10px;" type="button">
+			<xf:label>기타</xf:label>
+		</xf:trigger></xf:group></body>
+</html>

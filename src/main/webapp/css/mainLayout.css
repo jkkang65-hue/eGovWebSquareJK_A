@@ -1,0 +1,33 @@
+html, body{overflow: hidden;}
+/*  main  */
+.head{background-color: #f8f8f8;}
+.logo{ background: url(../img/w5_logo.png) 0px 0px/190px no-repeat; display:inline-block; width: 190px; height: 44px;margin-left:8px;}
+.logo_white{ background: url(../img/w5_logo_white.png) 0px 0px/190px no-repeat; display:inline-block; width: 190px; height: 44px;}
+
+/* left menu */
+.reset { left: 10px !important; *padding-left:10px !important;}
+.slide {height: 100% !important; background: #fff; overflow: auto; overflow-x: hidden;}
+.slideBtn{background: url("../img/btn_slide_close.png") no-repeat;}
+.leftMenuGrpHide{ left: -209px !important; }
+.leftMenuGrpHide .slideBtn{ background: url("../img/btn_slide_open.gif") no-repeat; }
+.leftMenuLbl1, .leftMenuLbl2{display: block;}
+
+/* tabControl */
+.eduMainTab .w2tabcontrol_tabhost li {background:transparent;}
+.eduMainTab .w2tabcontrol_tabhost .w2tabcontrol_tab_center {padding-right:4px;}
+.eduMainTab .w2tabcontrol_container { position: absolute; right: 0px; left: 0px; top: 31px; bottom: 0px; overflow-y: auto; border:0px; height: auto !important;}
+.eduMainTab .w2tabcontrol_tab_close, .w2tabcontrol_tab_close2 { position: relative; top: 10px;height: 10px; width: 10px;}
+.eduMainTab .w2iframe{position:absolute;width:100%;height:100%;overflow:auto;}
+
+/* windowContainer */
+.w2window_header{background-image: none;background-color: #f1f1f1;}
+.w2window_header_icon{display: none;}
+.w2window_header_title{position: static;height: auto;line-height: 24px;padding:0px 0px 0px 6px;}
+.w2window_header_title:before, .w2window_header_title::before{content: "\25B6";line-height: 24px;}
+.w2window_selected_header{background-image: none; background-color: #457195;}
+.w2window_selected_header .w2window_header_title{color:#fff;}
+.w2window_no_status .w2window_content {bottom: 0px;border-style: none;}
+.w2window_content{left:0px; right:0px; top:1px; border-left-style: none; border-right-style: none;}
+
+.cmFooter{display: none;}
+.cmWsContent{bottom:0px !important;}

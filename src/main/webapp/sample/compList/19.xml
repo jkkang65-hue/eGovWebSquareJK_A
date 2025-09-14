@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:ev="http://www.w3.org/2001/xml-events"
+    xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+    <head>
+    	<w2:type>DEFAULT</w2:type>
+        <w2:buildDate/>
+        <xf:model>
+            <xf:instance>
+                <data xmlns=""/>
+            </xf:instance>
+            <w2:dataCollection baseNode="map">
+            </w2:dataCollection>
+            <w2:workflowCollection>
+            </w2:workflowCollection>
+        </xf:model>
+         <script type="text/javascript" lazy="false"><![CDATA[
+        
+	edu.onpageload = function() {
+		edu.addWidget("E01");
+	};
+	
+	edu.onpageunload = function() {
+		
+	};
+	
+	
+	edu.ui_addWidget_onviewchange = function(info) {
+		//var curType = info.newValue;
+		edu.addWidget(info.newValue);
+		this.setValue("");
+	};
+	
+	edu.addWidget = function(type){
+		var wTitle, wSrc, wWidth=3, wHeight=3, wPath = "/ws5/sample/compList/widgetContent/", wId;
+		
+		switch(type){
+			case "C01":
+				wTitle = "기기 유형별 조회수";
+				wSrc = wPath+"wcPage1.xml";
+			break;
+			case "C02":
+				wTitle = "성별 조회수";
+				wSrc = wPath+"wcPage2.xml";
+			break;
+			case "C03":
+				wTitle = "일자별 조회수";
+				wSrc = wPath+"wcPage3.xml";
+			break;
+			case "E01":
+				wTitle = "사용자 조회";
+				wSrc = wPath+"wcPage4.xml";
+				wHeight = 5;	
+			break;
+			case "E02":
+				wTitle = "캘린더";
+				wSrc = wPath+"wcPage5.xml";
+				wHeight = 4;
+				wWidth = 3;	
+			break;
+			default : return;
+		}
+		
+		wId = "W"+type;
+		
+		if(ui_widget.getWidgetById( wId )){
+			ui_widget.moveWidget( wId , 0 , 0 );	
+		}
+		
+		var opt = {
+			id : wId,
+			src : wSrc,
+			title : wTitle,
+			x : 0,
+			y : 0,
+			scope : true,
+			unitWidth : wWidth,
+    		unitHeight : wHeight
+		};
+		
+		//ui_widget.getWidgetById( id );
+		
+		ui_widget.addWidgets( opt );
+		
+	};
+	]]></script>
+    </head>
+    <body ev:onpageload="edu.onpageload" ev:onpageunload="edu.onpageunload">
+    <xf:group style="" id="" class="absBox">
+    	<xf:group class="section_title " id="" style="padding: 10px;">
+    		<w2:textbox id="section"
+    			label="WidgetContainer로 웹스퀘어 파일을 동적으로 구성할 수 있다.&lt;br/&gt;( source : 19.xml )"
+    			style="max-height: 36px;">
+    		</w2:textbox>
+    	</xf:group>
+    	<xf:group style="overflow: hidden;" id="" class="">
+    		<xf:group style="float: left;" id="" class="">
+    			<xf:select1 allOption="" appearance="minimal" chooseOption="true" chooseOptionLabel="위젯 추가" class="btnWidgetSelectbox"
+    				direction="auto" disabled="false" disabledClass="w2selectbox_disabled" displayMode="label"
+    				ev:onviewchange="edu.ui_addWidget_onviewchange" id="ui_addWidget" optionOrder="false" ref="" style="" submenuSize="auto"
+    				visibleRowNum="10">
+    				<xf:choices>
+    					<xf:item>
+    						<xf:label><![CDATA[사용자 조회]]></xf:label>
+    						<xf:value><![CDATA[E01]]></xf:value>
+    					</xf:item>
+    					<xf:item>
+    						<xf:label><![CDATA[캘린더]]></xf:label>
+    						<xf:value><![CDATA[E02]]></xf:value>
+    					</xf:item>
+    					<xf:item>
+    						<xf:label><![CDATA[기기 유형별 조회수]]></xf:label>
+    						<xf:value><![CDATA[C01]]></xf:value>
+    					</xf:item>
+    					<xf:item>
+    						<xf:label><![CDATA[성별 조회수]]></xf:label>
+    						<xf:value><![CDATA[C02]]></xf:value>
+    					</xf:item>
+    					<xf:item>
+    						<xf:label><![CDATA[일자별 조회수]]></xf:label>
+    						<xf:value><![CDATA[C03]]></xf:value>
+    					</xf:item>
+    				</xf:choices>
+    			</xf:select1>
+    		</xf:group>
+
+    	</xf:group>
+    	<xf:group style="position: absolute;left: 0px;right: 0px;top:100px;bottom: 0px;" id="">
+    		<w2:widgetContainer mode="pushpull" unitHeightPixel="100" minUnitWidth="" verticalMargin="5" widgetMove="true" threshold="null"
+    			style="min-width:400px;min-height: 400px;height: 100%;box-sizing:border-box;background-color: #fefefe;" id="ui_widget" params="" horizontalMargin="5" cols="6"
+    			widgetResize="true" maxUnitWidth="">
+    		</w2:widgetContainer>
+    	</xf:group>
+    </xf:group></body>
+</html>

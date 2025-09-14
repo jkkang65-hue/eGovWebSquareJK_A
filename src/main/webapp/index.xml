@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:ev="http://www.w3.org/2001/xml-events"
+    xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+    <head>
+    	<w2:type>DEFAULT</w2:type>
+    	<w2:buildDate />
+    	<xf:model>
+    		<xf:instance>
+    			<data xmlns="" />
+    		</xf:instance>
+    	</xf:model>
+    	<style type="text/css"><![CDATA[
+    		.w2anchor a{
+    			color:steelblue;
+    		}
+    		
+    		.w2anchor a:hover{
+    			color:orange;
+    		}
+    	]]></style>
+    	<script type="javascript" lazy="false"><![CDATA[ 
+		
+	edu.onpageload = function() {
+		
+	};
+	
+	edu.onpageunload = function() {
+		
+	};
+	]]></script>
+    </head>
+    <body ev:onpageload="edu.onpageload" ev:onpageunload="edu.onpageunload">
+	<xf:group style="padding: 60px;" id="" class="">
+    	<xf:group style="width: 420px;margin: 0px auto;" id=""><w2:textbox tagname="h1" style="text-align:center;font-size:40px;margin-bottom: 20px;" id="" label="Hello WebSquare!!"></w2:textbox>
+    		<xf:group style="" id="">
+
+    			<w2:anchor href="/eGovWebSquareJK_A/jk.do?w2xPath=/training/complete/jkkang1.xml" outerDiv="true"
+    				style="display:block;font-size:2em;line-height:2.5em;text-align:center;" target="_blank">
+    				<xf:label><![CDATA[실습 완성 페이지 리스트 이동☞]]></xf:label>
+    			</w2:anchor>
+    		</xf:group></xf:group></xf:group>
+    </body>
+</html>

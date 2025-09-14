@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:ev="http://www.w3.org/2001/xml-events"
+    xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+    <head>
+    	<w2:type>DEFAULT</w2:type>
+        <w2:buildDate/>
+        <xf:model>
+        	<xf:instance>
+        		<data xmlns="" />
+        	</xf:instance>
+        	<w2:dataCollection baseNode="map">
+        		<w2:dataMap baseNode="map" id="dc_userInfo">
+        			<w2:keyInfo>
+        				<w2:key id="EMP_CD" name="사번" dataType="text"></w2:key>
+        				<w2:key id="EMP_NM" name="성명" dataType="text"></w2:key>
+        				<w2:key id="GENDER_CD" name="성별"
+        					dataType="text">
+        				</w2:key>
+        				<w2:key id="JOIN_DATE" name="입사일"
+        					dataType="text">
+        				</w2:key>
+        				<w2:key id="ROLE_CD" name="역할"
+        					dataType="text">
+        				</w2:key>
+        				<w2:key id="EMAIL" name="이메일" dataType="text"></w2:key>
+        			</w2:keyInfo>
+        			<w2:data use="true">
+        				<EMP_CD></EMP_CD>
+        				<EMP_NM></EMP_NM>
+        				<GENDER_CD></GENDER_CD>
+        				<JOIN_DATE><![CDATA[20180401]]></JOIN_DATE>
+        				<ROLE_CD></ROLE_CD>
+        				<EMAIL><![CDATA[tomcat0205@naver.com]]></EMAIL>
+        			</w2:data>
+        		</w2:dataMap>
+        		<w2:dataList baseNode="list" repeatNode="map"
+        			id="dc_codeRole" saveRemovedData="true">
+        			<w2:columnInfo>
+        				<w2:column id="code" name="name1"
+        					dataType="text">
+        				</w2:column>
+        				<w2:column id="disp" name="name2"
+        					dataType="text">
+        				</w2:column>
+        			</w2:columnInfo>
+        			<w2:data use="true">
+        				<w2:row>
+        					<code><![CDATA[01]]></code>
+        					<disp><![CDATA[개발자]]></disp>
+        				</w2:row>
+        				<w2:row>
+        					<code><![CDATA[02]]></code>
+        					<disp><![CDATA[디자이너]]></disp>
+        				</w2:row>
+        				<w2:row>
+        					<code><![CDATA[03]]></code>
+        					<disp><![CDATA[PM]]></disp>
+        				</w2:row>
+        				<w2:row>
+        					<code><![CDATA[04]]></code>
+        					<disp><![CDATA[PL]]></disp>
+        				</w2:row>
+        				<w2:row>
+        					<code><![CDATA[05]]></code>
+        					<disp><![CDATA[공통 개발자]]></disp>
+        				</w2:row>
+        			</w2:data>
+        		</w2:dataList>
+        	</w2:dataCollection>
+        	<w2:workflowCollection></w2:workflowCollection>
+        	<xf:submission id="sm_getUserInfo" ref=""
+        		target="data:json,dc_userInfo"
+        		action="/eGovWebSquareJK/getUserInfo.do" method="post"
+        		mediatype="application/json" encoding="UTF-8" instance=""
+        		replace="" errorHandler="" customHandler=""
+        		mode="asynchronous" processMsg="*** 조회중 입니다 ***" ev:submit=""
+        		ev:submitdone="" ev:submiterror="">
+        	</xf:submission>
+        </xf:model>
+        <script type="text/javascript"><![CDATA[
+        
+	edu.btn_search_onclick = function(e) {
+
+		// jkkang's debug
+		alert("button is called...");
+		
+		$w.executeSubmission("sm_getUserInfo");
+	};
+
+	edu.onpageload = function() {
+
+		alert("onpageload() is called...");		
+		
+		ui_gender.addItem("M", "남성");
+		ui_gender.addItem("F", "여성");
+		ui_gender.setSelectedIndex(0);
+	};
+	
+	edu.onpageunload = function() {
+		
+	};
+	]]></script>
+    </head>
+    
+    <body ev:onpageload="edu.onpageload" id="" ev:onpageunload="scwin._onpageunload">
+    	<xf:group style="padding: 10px;" id="" class="">
+    		<w2:textbox tagname="h2" style="margin-bottom:10px" label="컴포넌트 데이터 셋팅하기" id="">
+    		</w2:textbox>
+    		<xf:group style="border: 1px solid gray;padding: 10px;overflow: hidden;margin-bottom: 10px;"
+    			id="" class="">
+    			<xf:trigger	style="width: 80px;height: 23px;float:right;" id="btn_search" type="button" ev:onclick="edu.btn_search_onclick">
+    				<xf:label><![CDATA[조회]]></xf:label>
+    			</xf:trigger>
+    		</xf:group>
+    		
+    		<xf:group class="w2tb" id="" adaptive="layout" adaptiveThreshold="700" style="width:100%;" tagname="table">
+    			<xf:group style="" id="" class="" tagname="caption">
+    			</xf:group>
+    			<xf:group style="" id="" class="" tagname="colgroup">
+    				<xf:group tagname="col" style="width:100px" id="" class=""></xf:group>
+    				<xf:group tagname="col" id=""></xf:group>
+    				<xf:group tagname="col" style="width:100px"	id=""></xf:group>
+    				<xf:group tagname="col" id=""></xf:group>
+    			</xf:group>
+    			<xf:group style="" id="" class="" tagname="tr">
+    				<xf:group style="" id="" class="w2tb_th" tagname="th">이름
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group tagname="td" id="" class="w2tb_td">
+    					<xf:input id="ui_name"
+    						style="width: 144px;height: 24px;" initValue="강딸랑" ref="data:dc_userInfo.EMP_NM">
+    					</xf:input>
+    				</xf:group>
+    				<xf:group tagname="th" id="" class="w2tb_th">직책
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group class="w2tb_td" id="" tagname="td" style="">
+    					<xf:select1 selectedData="true"
+    						submenuSize="auto" allOption="" optionOrder="false"
+    						disabled="false" id="ui_position" direction="auto"
+    						chooseOption="" displayMode="label" appearance="minimal"
+    						disabledClass="w2selectbox_disabled"
+    						style="width: 148px;height: 24px;">
+    						<xf:choices>
+    							<xf:item>
+    								<xf:label><![CDATA[대표이사]]></xf:label>
+    								<xf:value><![CDATA[01]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[임원]]></xf:label>
+    								<xf:value><![CDATA[02]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[팀장]]></xf:label>
+    								<xf:value><![CDATA[03]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[팀원]]></xf:label>
+    								<xf:value><![CDATA[04]]></xf:value>
+    							</xf:item>
+    						</xf:choices>
+    					</xf:select1>
+    				</xf:group>
+    			</xf:group>
+    			<xf:group class="" id="" style="" tagname="tr">
+    				<xf:group class="w2tb_th" id="" style="" tagname="th">가입일
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group class="w2tb_td" id="" tagname="td">
+    					<w2:inputCalendar
+    						calendarValueType="yearMonthDate" focusOnDateSelect="false"
+    						footerDiv="false" id="ui_date" renderDiv="true"
+    						renderType="component" rightAlign="false"
+    						ref="data:dc_userInfo.JOIN_DATE"
+    						style="width:150px;height:24px;">
+    					</w2:inputCalendar>
+    				</xf:group>
+    				<xf:group class="w2tb_th" id="" tagname="th">성별
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group class="w2tb_td" id="" style="" tagname="td">
+    					<xf:select1 appearance="full" id="ui_gender"
+    						selectedIndex="-1" ref="data:dc_userInfo.GENDER_CD" rows="1"
+    						style="min-width:150px;min-height:10px;" cols="">
+    					</xf:select1>
+    				</xf:group>
+    			</xf:group>
+    			<xf:group class="" id="" style="" tagname="tr">
+    				<xf:group class="w2tb_th" id="" style=""
+    					tagname="th">이메일<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes></xf:group>
+    				<xf:group class="w2tb_td" id="" tagname="td">
+    				<xf:input id="ui_email" ref="data:dc_userInfo.EMAIL" style="width:100%;height:24px;"></xf:input></xf:group>
+    				<xf:group class="w2tb_th" id="" tagname="th">역할
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group class="w2tb_td" id="" style="" tagname="td">
+    					<xf:select appearance="full" id="ui_role"
+    						selectedindex="-1" cols="3" ref="data:dc_userInfo.ROLE_CD"
+    						style="min-width: 170px;min-height: 10px" rows="">
+    						<xf:choices>
+    							<xf:itemset nodeset="data:dc_codeRole">
+    								<xf:label ref="disp"></xf:label>
+    								<xf:value ref="code"></xf:value>
+    							</xf:itemset>
+    						</xf:choices>
+    					</xf:select>
+    				</xf:group>
+    			</xf:group>
+    		</xf:group>
+
+
+    	</xf:group>
+
+
+    	
+    </body>
+</html>

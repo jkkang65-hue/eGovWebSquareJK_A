@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:w2="http://www.inswave.com/websquare"
+	xmlns:xf="http://www.w3.org/2002/xforms">
+	<head>
+		<w2:type>DEFAULT</w2:type>
+		<w2:buildDate />
+		<xf:model>
+			<xf:instance>
+				<data xmlns="" />
+			</xf:instance>
+			<w2:dataCollection baseNode="map">
+				<w2:dataList id="dc_list" baseNode="list" saveRemovedData="true" repeatNode="map">
+					<w2:columnInfo>
+						<w2:column id="desc" name="name1" dataType="text"></w2:column>
+						<w2:column id="url" name="name2" dataType="text"></w2:column>
+					</w2:columnInfo>
+					<w2:data use="true">
+						<w2:row>
+							<desc><![CDATA[공통 모듈에서 자주 사용되는 API.]]></desc>
+							<url><![CDATA[/sample/compFn/fn_commonAPI.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[코드성 데이터를 화면에서 각각 적용하지 않고 script로 공통으로 적용하는 예시.]]></desc>
+							<url><![CDATA[/sample/compFn/fn_commonCodeSet.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[Generator 컴포넌트 기본 기능 샘플]]></desc>
+							<url><![CDATA[/sample/compFn/fn_generator_default.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[GridView 컴포넌트에 select가 2개 있을 경우 첫번째 select 선택에  따른 두번째 select 리스트를 변경하는 예시]]></desc>
+							<url><![CDATA[/sample/compFn/fn_grdiView_selectbox_multi_control.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[GridView 컴포넌트에 DataList의 CRUD에 관련된 주요 API.]]></desc>
+							<url><![CDATA[/sample/compFn/fn_gridView_crud.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[Submission에 적용하는 ref와 target에 따른 DataCollection 적용 예시]]></desc>
+							<url><![CDATA[/sample/compFn/fn_submission_dataCollection_bind.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[데이터 타입별 포맷 예시]]></desc>
+							<url><![CDATA[/sample/compFn/fn_dataFormat.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[데이터 타입별 속도 테스트 - JSON 포맷과 Array(대량 데이터용)포맷  ]]></desc>
+							<url><![CDATA[/sample/compFn/fn_largeData.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[JSON 관련 기본 API ]]></desc>
+							<url><![CDATA[/sample/compFn/fn_jsonUtils.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[디버깅 관련 기본 API ]]></desc>
+							<url><![CDATA[/sample/compFn/fn_debugging.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[Accordion 응용 화면 ]]></desc>
+							<url><![CDATA[/sample/compFn/fn_accordion.xml]]></url>
+						</w2:row>
+					</w2:data>
+				</w2:dataList>
+			</w2:dataCollection>
+			<w2:workflowCollection></w2:workflowCollection>
+		</xf:model>
+		<style type="text/css"><![CDATA[
+    		dl{margin:0px;font-family: arial;counter-reset: dtCounter;font-size:14px;}
+    		dt{font-weight: bold;}
+    		dt:before,dt::before{content:counter(dtCounter) ". ";counter-increment: dtCounter;}
+    		dd{margin-left: 6px;}
+    		dd:before,dd::before{content:"경로 : "}
+    		dd a:hover{color:coral;}
+    	]]></style>
+		<script type="javascript" lazy="false"><![CDATA[
+	
+	edu.onpageload = function() {
+		var tmpArr = dc_list.getAllJSON();
+		var tmpCount = tmpArr.length;
+		var tmpObj, tmpData;
+		for (var i = 0; i < tmpCount; i++) {
+			tmpData = tmpArr[i];
+			ui_gen.insertChild();
+			tmpObj = ui_gen.getChild(i, "ui_url");
+			tmpObj.setValue(tmpData.url);
+			tmpObj.setHref(location.pathname + "?w2xPath=" + tmpData.url);
+
+			tmpObj = ui_gen.getChild(i, "ui_txt");
+			tmpObj.setValue(tmpData.desc);
+		}
+	};
+
+	edu.onpageunload = function() {
+
+	};
+]]></script>
+	</head>
+	<body ev:onpageload="edu.onpageload" ev:onpageunload="edu.onpageunload">
+		<xf:group id="" style="" class="wrapper">
+			<w2:generator id="ui_gen" style="" tagname="dl">
+				<w2:textbox label="" id="ui_txt" style="" tagname="dt"></w2:textbox>
+				<xf:group id="" style="padding:6px;" class="" tagname="dd">
+					<w2:anchor id="ui_url" style="" outerDiv="false" clickEventElement="" class="" target="_blank">
+						<xf:label><![CDATA[]]>
+						</xf:label>
+					</w2:anchor>
+				</xf:group>
+				<hr style="height:1px;border-width:0px;border-bottom:1px solid #bbb;" />
+			</w2:generator>
+		</xf:group>
+	</body>
+</html>

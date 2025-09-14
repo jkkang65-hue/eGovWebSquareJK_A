@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:ev="http://www.w3.org/2001/xml-events"
+    xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+    <head>
+    	<w2:type>DEFAULT</w2:type>
+        <w2:buildDate/>
+        <xf:model>
+            <xf:instance>
+                <data xmlns=""/>
+            </xf:instance>
+            <w2:dataCollection baseNode="map">
+            </w2:dataCollection>
+            <w2:workflowCollection>
+            </w2:workflowCollection>
+        </xf:model>
+        <script type="text/javascript"><![CDATA[
+        ]]></script>
+    </head>
+    
+    <body>
+    	<xf:group style="padding: 10px;" id="" class="">
+    		<w2:textbox tagname="h2" style="margin-bottom:10px;"
+    			label="컴포넌트 데이터 셋팅하기" id="">
+    		</w2:textbox>
+    		<xf:group
+    			style="border: 1px solid gray;padding: 10px;overflow: hidden;margin-bottom: 10px;"
+    			id="" class="">
+    			<xf:trigger
+    				style="width: 80px;height: 23px;float:right;" id="btn_search"
+    				type="button">
+    				<xf:label><![CDATA[조회]]></xf:label>
+    			</xf:trigger>
+    		</xf:group>
+    		<xf:group class="w2tb" id="" adaptive="layout"
+    			adaptiveThreshold="700" style="width:150.00%;" tagname="table">
+    			<xf:group style="" id="" class="" tagname="caption">
+    			</xf:group>
+    			<xf:group style="" id="" class="" tagname="colgroup">
+    				<xf:group style="width:100px;" id="" class=""
+    					tagname="col">
+    				</xf:group>
+    				<xf:group tagname="col" style="width:16.67%;"
+    					id="">
+    				</xf:group>
+    				<xf:group tagname="col" style="width:100px;"
+    					id="">
+    				</xf:group>
+    				<xf:group class="" id="" style="" tagname="col">
+    				</xf:group>
+    				<xf:group class="" id="" style="width:100px;"
+    					tagname="col">
+    				</xf:group>
+    				<xf:group class="" id="" style="" tagname="col">
+    				</xf:group>
+    			</xf:group>
+    			<xf:group style="" id="" class="" tagname="tr">
+    				<xf:group style="" id="" class="w2tb_th"
+    					tagname="th">
+    					이름
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group tagname="td" id="" class="w2tb_td">
+    					<xf:input id="ui_name"
+    						style="width: 144px;height: 24px;" initValue="강딸랑"
+    						ref="data:dc_userInfo.EMP_NM">
+    					</xf:input>
+    				</xf:group>
+    				<xf:group tagname="th" id="" class="w2tb_th">
+    					직책
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group class="w2tb_td" id="" tagname="td"
+    					style="">
+    					<xf:select1 selectedData="true"
+    						submenuSize="auto" allOption="" optionOrder="false"
+    						disabled="false" id="ui_position" direction="auto"
+    						chooseOption="" displayMode="label" appearance="minimal"
+    						disabledClass="w2selectbox_disabled"
+    						style="width: 148px;height: 24px;">
+    						<xf:choices>
+    							<xf:item>
+    								<xf:label><![CDATA[대표이사]]></xf:label>
+    								<xf:value><![CDATA[01]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[임원]]></xf:label>
+    								<xf:value><![CDATA[02]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[팀장]]></xf:label>
+    								<xf:value><![CDATA[03]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[팀원]]></xf:label>
+    								<xf:value><![CDATA[04]]></xf:value>
+    							</xf:item>
+    						</xf:choices>
+    					</xf:select1>
+    				</xf:group>
+    			</xf:group>
+    			<xf:group class="" id="" style="" tagname="tr">
+    				<xf:group class="w2tb_th" id="" style=""
+    					tagname="th">가입일<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes></xf:group>
+    				<xf:group class="w2tb_td" id="" tagname="td"><w2:inputCalendar calendarValueType="yearMonthDate" focusOnDateSelect="false" footerDiv="false" id="ui_date" renderDiv="true" renderType="component" rightAlign="false" ref="data:dc_userInfo.JOIN_DATE" style=";width:150px;height:24px;"></w2:inputCalendar></xf:group>
+    				<xf:group class="w2tb_th" id="" tagname="th">성별<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes></xf:group>
+    				<xf:group class="w2tb_td" id="" style=""
+    					tagname="td">
+    					<xf:select1 allOption="" appearance="minimal"
+    						chooseOption="" direction="auto" disabled="false"
+    						disabledClass="w2selectbox_disabled" displayMode="label"
+    						id="selectbox1" optionOrder="false" selectedData="true"
+    						style="width: 148px;height: 24px;" submenuSize="auto">
+    						<xf:choices>
+    							<xf:item>
+    								<xf:label><![CDATA[대표이사]]></xf:label>
+    								<xf:value><![CDATA[01]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[임원]]></xf:label>
+    								<xf:value><![CDATA[02]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[팀장]]></xf:label>
+    								<xf:value><![CDATA[03]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[팀원]]></xf:label>
+    								<xf:value><![CDATA[04]]></xf:value>
+    							</xf:item>
+    						</xf:choices>
+    					</xf:select1>
+    				</xf:group>
+    			</xf:group>
+    		</xf:group>
+
+
+    	</xf:group>
+
+
+    	
+    </body>
+</html>

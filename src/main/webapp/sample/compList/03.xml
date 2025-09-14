@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/ws5/websquare/externalJS/fullCalendar/fullcalendar.css" type="text/css"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:w2="http://www.inswave.com/websquare"
+	xmlns:xf="http://www.w3.org/2002/xforms">
+	<head>
+		<w2:type>DEFAULT</w2:type>
+		<w2:buildDate />
+		<xf:model>
+			<xf:instance>
+				<data xmlns=""></data>
+			</xf:instance>
+			<w2:dataCollection>
+				<w2:dataList id="autoCompleteData" baseNode="list" style="" repeatNode="map" valueAttribute="">
+					<w2:columnInfo>
+						<w2:column id="label" name="label" dataType="text"></w2:column>
+						<w2:column id="value" name="value" dataType="text"></w2:column>
+					</w2:columnInfo>
+					<w2:data xmlns="" use="true">
+						<w2:row>
+							<label><![CDATA[김치]]></label>
+							<value><![CDATA[a1]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[김밥]]></label>
+							<value><![CDATA[a2]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[김녕]]></label>
+							<value><![CDATA[a3]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[김녕해수욕장]]></label>
+							<value><![CDATA[a4]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[나라]]></label>
+							<value><![CDATA[b1]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[나비]]></label>
+							<value><![CDATA[b2]]></value>
+						</w2:row>
+					</w2:data>
+				</w2:dataList>
+				<w2:dataList id="selectBoxData" baseNode="list" style="" repeatNode="map" valueAttribute="">
+					<w2:columnInfo>
+						<w2:column id="disp" name="label" dataType="text"></w2:column>
+						<w2:column id="value" name="value" dataType="text"></w2:column>
+					</w2:columnInfo>
+					<w2:data xmlns="" use="true">
+						<w2:row>
+							<disp><![CDATA[딸기]]></disp>
+							<value><![CDATA[01]]></value>
+						</w2:row>
+						<w2:row>
+							<disp><![CDATA[바나나]]></disp>
+							<value><![CDATA[02]]></value>
+						</w2:row>
+						<w2:row>
+							<disp><![CDATA[자몽]]></disp>
+							<value><![CDATA[03]]></value>
+						</w2:row>
+						<w2:row>
+							<disp><![CDATA[천혜향]]></disp>
+							<value><![CDATA[04]]></value>
+						</w2:row>
+					</w2:data>
+				</w2:dataList>
+				<w2:dataList baseNode="items" id="dc_schedule" repeatNode="item" saveRemovedData="true" style="" valueAttribute="">
+					<w2:columnInfo>
+						<w2:column dataType="text" id="dateKind" name="dateKind"></w2:column>
+						<w2:column dataType="text" id="dateName" name="명칭"></w2:column>
+						<w2:column dataType="text" id="isHoliday" name="휴일유무"></w2:column>
+						<w2:column dataType="text" id="sDate" name="시작일"></w2:column>
+						<w2:column dataType="text" id="eDate" name="종료일"></w2:column>
+						<w2:column dataType="text" id="remarks" name="remarks"></w2:column>
+						<w2:column dataType="text" id="seq" name="seq"></w2:column>
+					</w2:columnInfo>
+					<w2:data use="true" xmlns="">
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[신정]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170101]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170101]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[설날]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170127]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170127]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[설날]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170128]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170128]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[설날]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170129]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170129]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[대체공휴일]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170130]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170130]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[삼일절]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170301]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170301]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[석가탄신일]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170503]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170503]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[어린이날]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170505]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170505]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[대통령선거일]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170509]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170509]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[현충일]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170606]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170606]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[제헌절]]></dateName>
+							<isHoliday><![CDATA[N]]></isHoliday>
+							<sDate><![CDATA[20170717]]></sDate>
+							<remarks><![CDATA[
+국경일(2014. 12. 30. 법률 12915호)이지만 관공서의 공휴일(2013. 11. 05. 대통령령 24828호)이 아님.
+]]></remarks>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170717]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[광복절]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20170815]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20170815]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[개천절]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20171003]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20171003]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[추석]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20171003]]></sDate>
+							<seq><![CDATA[2]]></seq>
+							<eDate><![CDATA[20171003]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[추석]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20171004]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20171004]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[추석]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20171005]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20171005]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[대체공휴일]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20171006]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20171006]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[한글날]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20171009]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20171009]]></eDate>
+						</w2:row>
+						<w2:row>
+							<dateKind><![CDATA[01]]></dateKind>
+							<dateName><![CDATA[기독탄신일]]></dateName>
+							<isHoliday><![CDATA[Y]]></isHoliday>
+							<sDate><![CDATA[20171225]]></sDate>
+							<seq><![CDATA[1]]></seq>
+							<eDate><![CDATA[20171225]]></eDate>
+						</w2:row>
+					</w2:data>
+				</w2:dataList>
+			</w2:dataCollection>
+		</xf:model>
+		<script type="javascript" lazy="false"><![CDATA[
+	
+
+	edu.selectbox10_onchange = function(){
+		calendar1.setSkin( this.getValue() );
+	};
+		
+		
+	edu.onpageload = function() {
+		pageList1.setCount( 5 );	//pageList component
+	};
+	]]></script>
+	</head>
+	<body ev:onpageload="edu.onpageload">
+		<xf:group id="" style="padding:10px;" class="">
+			<xf:group id="" style="padding: 10px;" class="section_title">
+				<w2:textbox id="" style=""
+					label="폼을 구성하는 컴포넌트로, 항목이나 특정 값 선택이 가능한 컴포넌트이다.&lt;br/&gt;Checkbox, Radio, SelectBox, MultiSelect, CheckCombobox, AutoComplete, Slider, Calendar, PageList, ScheduleCalendar가 해당된다.&lt;br/&gt;( source : 03.xml )">
+				</w2:textbox>
+			</xf:group>
+			<xf:group id="" style="overflow:hidden;">
+				<xf:group id="" style="width:213px;height:136px;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02" label="Checkbox"></w2:textbox>
+					<xf:select id="" cols="" appearance="full" style="text-align: left;margin-left: 14px;margin-top: 14px;"
+						selectedindex="-1" rows="">
+						<xf:choices>
+							<xf:itemset nodeset="data:selectBoxData">
+								<xf:label ref="disp"></xf:label>
+								<xf:value ref="value"></xf:value>
+							</xf:itemset>
+						</xf:choices>
+					</xf:select>
+				</xf:group>
+				<xf:group id="" style="width:213px;height:136px;text-align: center;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02" label="Radio"></w2:textbox>
+					<xf:select1 id="" selectedIndex="-1" cols="2" appearance="full" style="margin-top: 14px;" rows="">
+						<xf:choices>
+							<xf:itemset nodeset="data:selectBoxData">
+								<xf:label ref="disp"></xf:label>
+								<xf:value ref="value"></xf:value>
+							</xf:itemset>
+						</xf:choices>
+					</xf:select1>
+				</xf:group>
+				<xf:group id="" style="width:213px;height:136px;text-align:center;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02" label="SelectBox"></w2:textbox>
+					<xf:select1 id="" appearance="minimal" style="height:40px;width:160px;margin-top:10px;" direction="auto" chooseOption=""
+						displayMode="label" allOption="" disabled="false" submenuSize="auto">
+						<xf:choices>
+							<xf:itemset nodeset="data:selectBoxData">
+								<xf:label ref="disp"></xf:label>
+								<xf:value ref="value"></xf:value>
+							</xf:itemset>
+						</xf:choices>
+					</xf:select1>
+				</xf:group>
+				<xf:group id="" style="width:213px;height:136px;text-align:center;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02" label="MultiSelect"></w2:textbox>
+					<xf:select id="" appearance="minimal" style="width:160px;margin-top: 10px;">
+						<xf:choices>
+							<xf:itemset nodeset="data:selectBoxData">
+								<xf:label ref="disp"></xf:label>
+								<xf:value ref="value"></xf:value>
+							</xf:itemset>
+						</xf:choices>
+					</xf:select>
+				</xf:group>
+				<xf:group id="" style="width:213px;height:136px;text-align:center;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02" label="CheckCombobox"></w2:textbox>
+					<xf:checkcombobox id="" delimiter="" appearance="minimal" style="height:40px;width:160px;margin-top:10px;"
+						direction="auto" chooseOption="" displayMode="label" allOption="" submenuSize="auto" disabled="false" separator=",">
+						<xf:choices>
+							<xf:itemset nodeset="data:selectBoxData">
+								<xf:label ref="disp"></xf:label>
+								<xf:value ref="value"></xf:value>
+							</xf:itemset>
+						</xf:choices>
+					</xf:checkcombobox>
+				</xf:group>
+				<xf:group id="" style="width:213px;height:136px;text-align:center;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02" label="AutoComplete"></w2:textbox>
+					<w2:autoComplete interactionMode="" id="" style="height:40px;width:160px;margin-top:10px;" search="start"
+						displayMode="label" useKeywordHighlight="false" submenuSize="auto" editType="select">
+						<w2:choices>
+							<w2:itemset nodeset="data:autoCompleteData">
+								<w2:label ref="label"></w2:label>
+								<w2:value ref="value"></w2:value>
+							</w2:itemset>
+						</w2:choices>
+					</w2:autoComplete>
+				</xf:group><xf:group id="" style="width:434px;height: 100px;" class="section dmb fl dmr">
+					<w2:textbox id="" style="" label="PageList" class="contTitle02 dmb" />
+					<w2:pageList pageSize="10" displayFormat="#" id="pageList1" style="height: 45px;margin:0px auto;">
+					</w2:pageList>
+				</xf:group>
+				<xf:group id="" style="width:434px;height:100px;text-align:center;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02 dmb" label="Slider"></w2:textbox>
+					<w2:slider id="" style="position: relative ;height: 40px;width:250px;" class="" showScale="true"
+						setBackground="true" maxValue="100" minValue="0" increment="10" value="10">
+					</w2:slider>
+				</xf:group>
+
+				<xf:group id="" style="width:434px;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" label="Calendar" class="contTitle02" />
+					<xf:group id="" style="text-align: center;" class="dp">
+						<w2:span label="calendarClass:" style="" id="" class="dmr"></w2:span>
+						<xf:select1 id="" disabledClass="w2selectbox_disabled" appearance="minimal" style="width:70px;height:24px;"
+							emptyItem="true" ev:onchange="edu.selectbox10_onchange" direction="auto" chooseOption="" displayMode="label" allOption=""
+							submenuSize="auto" disabled="false" textAlign="center">
+							<xf:choices>
+								<xf:item>
+									<xf:label><![CDATA[class1]]></xf:label>
+									<xf:value><![CDATA[class1]]></xf:value>
+								</xf:item>
+								<xf:item>
+									<xf:label><![CDATA[class2]]></xf:label>
+									<xf:value><![CDATA[class2]]></xf:value>
+								</xf:item>
+								<xf:item>
+									<xf:label><![CDATA[class3]]></xf:label>
+									<xf:value><![CDATA[class3]]></xf:value>
+								</xf:item>
+								<xf:item>
+									<xf:label><![CDATA[class4]]></xf:label>
+									<xf:value><![CDATA[class4]]></xf:value>
+								</xf:item>
+								<xf:item>
+									<xf:label><![CDATA[class5]]></xf:label>
+									<xf:value><![CDATA[class5]]></xf:value>
+								</xf:item>
+							</xf:choices>
+						</xf:select1>
+					</xf:group>
+					<w2:calendar id="calendar1" style="margin:0px auto;margin-bottom: 6px;" calendarClass="class1"></w2:calendar>
+				</xf:group>
+				<xf:group class="section" id="" style="min-width:400px;min-height: 245px;position: relative;clear:both;">
+					<w2:textbox class="contTitle02" id="" label="ScheduleCalendar" style=""></w2:textbox>
+					<xf:group class="p10" id="" style="">
+						<w2:scheduleCalendar dataList="dc_schedule" defaultDate="" editable="false" endColumn="eDate" headerLeftBtn="true"
+							headerRightBtn="true" headerTitle="true" id="" ioFormat="yyyyMMdd" lang="ko" selectable="false" startColumn="sDate"
+							style="height: 400px;max-width: 900px;margin: 0px auto;" titleColumn="dateName">
+						</w2:scheduleCalendar>
+					</xf:group>
+				</xf:group>
+				
+			</xf:group>
+
+		</xf:group>
+	</body>
+</html>

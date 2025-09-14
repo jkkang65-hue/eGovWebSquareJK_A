@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:w2="http://www.inswave.com/websquare"
+	xmlns:xf="http://www.w3.org/2002/xforms">
+	<head>
+		<w2:type>DEFAULT</w2:type>
+		<w2:buildDate />
+		<xf:model>
+			<xf:instance>
+				<data xmlns="" />
+			</xf:instance>
+			<w2:dataCollection baseNode="map">
+				<w2:dataList id="dc_list" baseNode="list" saveRemovedData="true" repeatNode="map">
+					<w2:columnInfo>
+						<w2:column id="desc" name="name1" dataType="text"></w2:column>
+						<w2:column id="url" name="name2" dataType="text"></w2:column>
+					</w2:columnInfo>
+					<w2:data use="true">
+						<w2:row>
+							<desc><![CDATA[그리드뷰와 연계한 추가/수정/삭제 기능, 검색 기능, 팝업 연계 등이 구현되어있다.]]></desc>
+							<url><![CDATA[/ws5/sample/pageFn/page_default.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[GridView의 기능을 Generator로 구현한 예시이다.]]></desc>
+							<url><![CDATA[/ws5/sample/pageFn/page_generator.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[기본 데이터 포맷(JSON)과 대용량 데이터 포맷(Array)을 DataList에 셋팅하기 위한 Submission의 설정 예시이다.]]></desc>
+							<url><![CDATA[/ws5/sample/pageFn/page_largeData.xml]]></url>
+						</w2:row>
+						<w2:row>
+							<desc><![CDATA[단건 저장에 대한 예시로 필수값 체크, 팝업 연계가 구현되어있다.]]></desc>
+							<url><![CDATA[/ws5/sample/pageFn/page_saveForm.xml]]></url>
+						</w2:row>
+					</w2:data>
+				</w2:dataList>
+			</w2:dataCollection>
+			<w2:workflowCollection></w2:workflowCollection>
+		</xf:model>
+		<style type="text/css"><![CDATA[
+    		dl{margin:0px;font-family: arial;counter-reset: dtCounter;font-size:14px;}
+    		dt{font-weight: bold;}
+    		dt:before,dt::before{content:counter(dtCounter) ". ";counter-increment: dtCounter;}
+    		dd{margin-left: 6px;}
+    		dd:before,dd::before{content:"경로 : "}
+    		dd a:hover{color:coral;}
+    	]]></style>
+		<script type="javascript" lazy="false"><![CDATA[
+    		
+	edu.onpageload = function() {
+		var tmpArr = dc_list.getAllJSON();
+		var tmpCount = tmpArr.length;
+		var tmpObj,tmpData;
+		for(var i=0;i<tmpCount;i++){
+			tmpData = tmpArr[i];
+			ui_gen.insertChild();
+			tmpObj = ui_gen.getChild( i , "ui_url" );
+			tmpObj.setValue(tmpData.url);
+			tmpObj.setHref( location.pathname+"?w2xPath="+tmpData.url );
+			
+			tmpObj = ui_gen.getChild( i , "ui_txt" );
+			tmpObj.setValue(tmpData.desc);
+		} 
+	};
+	
+	edu.onpageunload = function() {
+		
+	};
+	]]></script>
+	</head>
+	<body ev:onpageload="edu.onpageload" ev:onpageunload="edu.onpageunload">
+		<xf:group id="" style="" class="wrapper">
+			<w2:generator id="ui_gen" style="" tagname="dl">
+				<w2:textbox label="" id="ui_txt" style="" tagname="dt"></w2:textbox>
+				<xf:group id="" style="padding:6px;" class="" tagname="dd">
+					<w2:anchor id="ui_url" style="" outerDiv="false" clickEventElement="" class="" target="_blank">
+						<xf:label><![CDATA[]]>
+						</xf:label>
+					</w2:anchor>
+				</xf:group>
+				<hr style="height:1px;border-width:0px;border-bottom:1px solid #bbb;" />
+			</w2:generator>
+		</xf:group>
+	</body>
+</html>

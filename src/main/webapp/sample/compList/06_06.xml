@@ -1,0 +1,975 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events"
+	xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+	<head>
+		<w2:type>DEFAULT</w2:type>
+		<w2:buildDate />
+		<xf:model>
+			<xf:instance>
+				<data xmlns="" />
+			</xf:instance>
+			<w2:dataCollection baseNode="map">
+				<w2:dataList id="dataList1" style="" saveRemovedData="true"
+					valueAttribute="">
+					<w2:columnInfo>
+						<w2:column id="branch" name="branch" dataType="text"></w2:column>
+						<w2:column id="market" name="market" dataType="text"></w2:column>
+						<w2:column id="model" name="model" dataType="text"></w2:column>
+						<w2:column id="sale_number" name="sale_number" dataType="text"></w2:column>
+						<w2:column id="sale_price" name="sale_price" dataType="text"></w2:column>
+					</w2:columnInfo>
+					<w2:data xmlns="" use="true">
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[7]]></sale_number>
+							<sale_price><![CDATA[700000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[17]]></sale_number>
+							<sale_price><![CDATA[2200000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[28]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[23]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[14]]></sale_number>
+							<sale_price><![CDATA[2110000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[7]]></sale_number>
+							<sale_price><![CDATA[290000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[30]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[F전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[31]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[7]]></sale_number>
+							<sale_price><![CDATA[700000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[210000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[17]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[22]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[15]]></sale_number>
+							<sale_price><![CDATA[1500000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[30]]></sale_number>
+							<sale_price><![CDATA[3600000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1320000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[41]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[32]]></sale_number>
+							<sale_price><![CDATA[3840000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[23]]></sale_number>
+							<sale_price><![CDATA[2270000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[2660000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[17]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[7]]></sale_number>
+							<sale_price><![CDATA[700000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[2800000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[32]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[10]]></sale_number>
+							<sale_price><![CDATA[2430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[F전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[15]]></sale_number>
+							<sale_price><![CDATA[1500000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[30]]></sale_number>
+							<sale_price><![CDATA[3600000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1320000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[32]]></sale_number>
+							<sale_price><![CDATA[3840000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[33]]></sale_number>
+							<sale_price><![CDATA[2980000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[F전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[10]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[7]]></sale_number>
+							<sale_price><![CDATA[700000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[200000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[F전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[15]]></sale_number>
+							<sale_price><![CDATA[1500000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[30]]></sale_number>
+							<sale_price><![CDATA[3600000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1320000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[10]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[32]]></sale_number>
+							<sale_price><![CDATA[3840000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[F전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[2]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[26]]></sale_number>
+							<sale_price><![CDATA[2440000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[18]]></sale_number>
+							<sale_price><![CDATA[2650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[G전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[7]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[F전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[15]]></sale_number>
+							<sale_price><![CDATA[1500000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[30]]></sale_number>
+							<sale_price><![CDATA[3600000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1320000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[1]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[32]]></sale_number>
+							<sale_price><![CDATA[3840000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[F전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[7]]></sale_number>
+							<sale_price><![CDATA[700000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[1]]></sale_number>
+							<sale_price><![CDATA[130000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[37]]></sale_number>
+							<sale_price><![CDATA[2990000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[13]]></sale_number>
+							<sale_price><![CDATA[2130000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제5대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제3대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[80]]></sale_number>
+							<sale_price><![CDATA[2200000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[19]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제4대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[9]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제2대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[12]]></sale_number>
+							<sale_price><![CDATA[1430000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[B전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[41]]></sale_number>
+							<sale_price><![CDATA[4000000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[37]]></sale_number>
+							<sale_price><![CDATA[6500000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[D전자]]></market>
+							<model><![CDATA[갤럭시S4]]></model>
+							<sale_number><![CDATA[3]]></sale_number>
+							<sale_price><![CDATA[2200000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[F전자]]></market>
+							<model><![CDATA[아이폰5S]]></model>
+							<sale_number><![CDATA[11]]></sale_number>
+							<sale_price><![CDATA[1650000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[E전자]]></market>
+							<model><![CDATA[아이폰5]]></model>
+							<sale_number><![CDATA[18]]></sale_number>
+							<sale_price><![CDATA[3360000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[A전자]]></market>
+							<model><![CDATA[갤럭시노트3]]></model>
+							<sale_number><![CDATA[22]]></sale_number>
+							<sale_price><![CDATA[1080000]]></sale_price>
+						</w2:row>
+						<w2:row>
+							<branch><![CDATA[제1대리점]]></branch>
+							<market><![CDATA[C전자]]></market>
+							<model><![CDATA[갤럭시S5]]></model>
+							<sale_number><![CDATA[5]]></sale_number>
+							<sale_price><![CDATA[430000]]></sale_price>
+						</w2:row>
+					</w2:data>
+				</w2:dataList>
+			</w2:dataCollection>
+		</xf:model>
+		<script type="javascript" lazy="false"><![CDATA[
+	
+	edu.setNumFormat = function(value){
+		return value.replace(/(\d)(?=(?:\d{3})+(?!\d))/g, '$1,');
+	};
+	
+	edu.countFormatFunction = function(value) {
+		return "총 판매수량 : " + edu.setNumFormat(value) + "개";
+	};
+	
+	edu.sumFormatFunction = function(value) {
+		return "총 판매액 : " + edu.setNumFormat(value) + "원";
+	};
+
+	edu.gridView1_ongroupby = function(options) {
+		//{"sortIndex":[0],"sortOrder":[1]}
+		//{"sortIndex":[0,1],"sortOrder":[1,1],"filter":{}}
+		//{"sortIndex":[0,1,2],"sortOrder":[1,1,1],"filter":{}}
+
+		//options.groupbyFooter;	//Array
+		//options.rowNumFooter;		//Object
+		//options.rowNumHeader;		//Object
+		//options.sortIndex;		//Array
+		//options.sortOrder;		//Array
+
+		var flag = true;
+		if (flag) {
+			/* options 커스터마이징 */
+			options.rowNumHeader = {
+				colSpan : "6",
+				inputType : "expression",
+				expression : " toggle() + depthStr() + ' [ ' + count() + ' 건 ] ' ",
+				align : "left"
+			};
+			
+			options.rowNumFooter = {
+				colSpan : "4"
+			};
+			
+			options.groupbyFooter = [{
+				inputType : "expression",
+				expression : "SUM('sale_number')",
+				displayFormatter : "edu.countFormatFunction",
+				align : "right"
+			}, {
+				inputType : "expression",
+				expression : "SUM('sale_price')",
+				displayFormatter : "edu.sumFormatFunction",
+				align : "right"
+			}];
+			/* groupby 실행 */
+			gridView1.groupby(options);
+		} else {
+			return false; // false 리턴시 엔진에서 기본값으로 그룹바이 진행
+		}
+	};
+
+	edu.onpageload = function() {
+		
+	};
+	
+	edu.onpageunload = function() {
+		
+	};
+	]]></script>
+	</head>
+	<body ev:onpageload="edu.onpageload" ev:onpageunload="edu.onpageunload">
+		<xf:group id="" style="padding: 10px;">
+			<xf:group class="section_title" id="" style="padding: 10px;">
+				<w2:textbox class="" id=""
+					label="GridView의 Groupby 기능을 구현한 화면이다.&lt;br/&gt;( source : 06_06.xml )"
+					style="">
+				</w2:textbox>
+			</xf:group>
+			<xf:group id="" style="">
+				<w2:gridView dataList="dataList1" scrollByColumn="false"
+					id="gridView1" groupbyZone="true" groupbyZoneHeight="50"
+					groupbyZoneMessage="GridView의 Header를 drag하여 이곳에 drop하세요." groupbyZoneText-align="left" style="height: 396px;"
+					fixedColumnWithHidden="true" useShiftKey="false" visibleRowNum=""
+					rowNumVisible="true" autoFit="allColumn" ev:ongroupby="edu.gridView1_ongroupby" sortable="true">
+					<w2:header id="header1" style="">
+						<w2:row id="row1" style="">
+							<w2:column blockSelect="false" id="column9" style="height:30px;"
+								inputType="text" width="110" value="대리점" sortable="">
+							</w2:column>
+							<w2:column blockSelect="false" id="column7" style="height:30px;"
+								inputType="text" width="105" value="제조사">
+							</w2:column>
+							<w2:column blockSelect="false" id="column5" style="height:30px;"
+								inputType="text" width="89" value="모델명" />
+							<w2:column blockSelect="false" id="column3" style="height:30px;"
+								inputType="text" width="152" value="수량">
+							</w2:column>
+							<w2:column blockSelect="false" id="column1" style="height:30px;"
+								width="171" inputType="text" value="단가">
+							</w2:column>
+						</w2:row>
+					</w2:header>
+					<w2:gBody id="gBody1" style="">
+						<w2:row id="row2" style="">
+							<w2:column blockSelect="false" id="branch"
+								style="height:30px;" inputType="text" width="110" textAlign="left"/>
+							<w2:column blockSelect="false" id="market"
+								style="height:30px;" inputType="text" width="105" textAlign="left"/>
+							<w2:column blockSelect="false" id="model"
+								style="height:30px;" inputType="text" width="89" textAlign="left"/>
+							<w2:column blockSelect="false" id="sale_number"
+								style="height:30px;" inputType="text" width="152" textAlign="right" dataType="number" displayFormat="#,##0개"/>
+							<w2:column blockSelect="false" id="sale_price"
+								style="height:30px;" width="171" inputType="text" textAlign="right" displayFormat="#,##0원" dataType="number"/>
+						</w2:row>
+					</w2:gBody>
+				</w2:gridView>
+			</xf:group>
+		</xf:group>
+	</body>
+</html>

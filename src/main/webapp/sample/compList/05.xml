@@ -1,0 +1,692 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:w2="http://www.inswave.com/websquare"
+	xmlns:xf="http://www.w3.org/2002/xforms">
+	<head>
+		<w2:type>DEFAULT</w2:type>
+		<w2:buildDate />
+		<xf:model>
+			<xf:instance>
+				<data xmlns=""></data>
+			</xf:instance>
+			<w2:dataCollection>
+				<w2:dataList id="listData" baseNode="list" style="" repeatNode="map" valueAttribute="">
+					<w2:columnInfo>
+						<w2:column id="label" name="label" dataType="text"></w2:column>
+						<w2:column id="value" name="value" dataType="text"></w2:column>
+					</w2:columnInfo>
+					<w2:data xmlns="" use="true">
+						<w2:row>
+							<label><![CDATA[자녀1]]></label>
+							<value><![CDATA[꽃돌]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[자녀2]]></label>
+							<value><![CDATA[꽃님]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[자녀3]]></label>
+							<value><![CDATA[꽃분]]></value>
+						</w2:row>
+						<w2:row>
+							<label><![CDATA[자녀4]]></label>
+							<value><![CDATA[꽃빈]]></value>
+						</w2:row>
+					</w2:data>
+				</w2:dataList>
+			</w2:dataCollection>
+		</xf:model>
+		<style type="text/css"><![CDATA[
+			.w2tabcontrol_container{height:200px;}
+		]]></style>
+		<script type="javascript" lazy="false"><![CDATA[
+	edu.fn_addForm = function() {
+		var tmpLength = generator1.getLength();
+
+		generator1.insertChild();
+
+		var tmpObj = generator1.getChild(tmpLength, "gen_textbox2");
+		tmpObj.setValue("자녀" + (tmpLength + 1));
+
+		tmpObj = generator1.getChild(tmpLength, "gen_input1");
+		tmpObj.focus();
+	};
+
+	edu.trigger4_onclick = function(e) {
+		var tmpIdx = this.getUserData("eduIdx") || 0;
+		var tabId = "addTab" + tmpIdx;
+		var tabOptions = {};
+		tabOptions.label = "AddTab" + tmpIdx;
+		tabOptions.openAction = "new";
+		tabOptions.closable = "true";
+
+		var contentOptions = {};
+		contentOptions.src = "/sample/compList/02.xml";
+
+		tabControl1.addTab(tabId, tabOptions, contentOptions);
+		tabControl1.setSelectedTabIndex(tabControl1.getTabIndex(tabId));
+		this.setUserData("eduIdx", tmpIdx + 1);
+	};
+
+	edu.trigger6_onclick = function(e) {
+		var tmpCurIdx = this.getGeneratedIndex();
+		generator1.removeChild(tmpCurIdx);
+	};
+
+	edu.trigger5_onclick = function(e) {
+		edu.fn_addForm();
+	};
+
+	edu.fn_switchMoveToRight = function(e) {
+		switch2.moveToRight();
+	};
+
+	edu.fn_switchMoveToLeft = function(e) {
+		switch2.moveToLeft();
+	};
+
+	//add content to windowContainer
+	edu.addWindowCont = function(contId, dispVal, msg) {
+		windowContainer1.createWindow(dispVal, null, "03.xml", dispVal, contId,
+				"existWindow", null, msg);
+		windowContainer1.setWindowStatusMsg(msg);
+	};
+
+	edu.btn_AddWinContent01_onclick = function(e) {
+		edu.addWindowCont("cont01", "page 03", "현재 화면 파일은 03.xml 입니다.");
+	};
+
+	edu.btn_AddWinContent02_onclick = function(e) {
+		edu.addWindowCont("cont02", "page 02", "현재 화면 파일은 02.xml 입니다.");
+	};
+
+	edu.ui_btn_groupInit_onclick = function(e) {
+		ui_group.init();
+	};
+
+	edu.ui_btn_tableInit_onclick = function(e) {
+		ui_table.init();
+	};
+
+	edu.ui_btn_slideHide_onclick = function(e) {
+		var compStatus = ui_slideHide.getUserData("_compStatus");
+		if (compStatus === "H") {
+			ui_slideHide.startSlide();
+			ui_slideHide.setUserData("_compStatus", "S");
+		} else {
+
+			ui_slideHide.startHide();
+			ui_slideHide.setUserData("_compStatus", "H");
+		}
+
+	};
+
+	edu.onpageload = function() {
+		var tmpDataArr = $w.data.listData.getAllJSON();
+		var tmpDataObj, tmpObj;
+
+		ui_group_input.setValue("WebSquare");
+		ui_group_select.setValue("Y");
+		ui_table_input.setValue("WebSquare");
+		ui_table_select.setValue("N");
+		ui_table_textarea.setValue("안녕하세요.\n반갑습니다.");
+
+		for (var i = 0; i < tmpDataArr.length; i++) {
+			generator1.insert();
+			tmpDataObj = tmpDataArr[i];
+			tmpObj = generator1.getChild(i, "gen_textbox2");
+			tmpObj.setValue(tmpDataObj.label);
+
+			tmpObj = generator1.getChild(i, "gen_input1");
+			tmpObj.setValue(tmpDataObj.value);
+		}
+	};
+
+	edu.onpageunload = function() {
+
+	};
+]]></script>
+	</head>
+	<body ev:onpageload="edu.onpageload" ev:onpageunload="edu.onpageunload">
+		<xf:group id="" style="padding:10px;" class="">
+			<xf:group id="" style="padding: 10px;"
+				class="section_title ">
+				<w2:textbox id="section" style=""
+					label="컨테이너 컴포넌트는 하위 컴포넌트를 가질 수 있고 레이아웃을 구성하는데 주로 사용된다. &lt;br/&gt;이 컴포넌트를 적절히 이용하여 하위 컴포넌트의 위치나 사이즈를 조절 할 수 있다.&lt;br/&gt;레이아웃 구성의 대부분이 Style Class에 관련된 부분이므로 디자인 가이드를 참고하자.&lt;br/&gt;Group, TableLayout, Repeat, Generator, Switch, Accordion, IFrame, WFrame, TabControl, WindowContainer&lt;br/&gt;( source : 05.xml )">
+				</w2:textbox>
+			</xf:group>
+			<xf:group id="" style="overflow:hidden;">
+				<xf:group id="" style="width: 400px;min-height: 240px;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02" label="Group"></w2:textbox>
+					<xf:group id="" style="padding" class="dp">
+						<xf:group class="tar dmb" id="" style="">
+							<xf:trigger id="ui_btn_groupInit" style="width: 100px;height: 23px;" type="button"
+								ev:onclick="edu.ui_btn_groupInit_onclick">
+								<xf:label><![CDATA[입력 초기화]]></xf:label>
+							</xf:trigger>
+						</xf:group>
+						<xf:group id="ui_group" style="height:164px;margin:0px auto;border:1px solid olive;padding: 0px 10px;" class="">
+							<xf:input class="dm" id="ui_group_input" initValue="" style="width: 144px;height: 21px;"></xf:input>
+							<w2:inputCalendar calendarValueType="yearMonthDate" class="dm" focusOnDateSelect="false" footerDiv="false" id=""
+								renderDiv="true" renderType="component" rightAlign="false" style="width: 150px;height: 23px;" weekStartsOn="0"
+								setCurrentDate="true">
+							</w2:inputCalendar>
+							<xf:select1 appearance="full" cols="2" id="" rows="" selectedIndex="1" style="min-width: 10px;min-height: 10px;"
+								class="dm">
+								<xf:choices>
+									<xf:item>
+										<xf:label><![CDATA[남]]></xf:label>
+										<xf:value><![CDATA[M]]></xf:value>
+									</xf:item>
+									<xf:item>
+										<xf:label><![CDATA[여]]></xf:label>
+										<xf:value><![CDATA[F]]></xf:value>
+									</xf:item>
+								</xf:choices>
+							</xf:select1>
+							<xf:select appearance="full" cols="3" id="" rows="" selectedindex="1" style="min-width:10px;min-height: 10px;"
+								class="dm">
+								<xf:choices>
+									<xf:item>
+										<xf:label><![CDATA[여행]]></xf:label>
+										<xf:value><![CDATA[1]]></xf:value>
+									</xf:item>
+									<xf:item>
+										<xf:label><![CDATA[사진촬영]]></xf:label>
+										<xf:value><![CDATA[2]]></xf:value>
+									</xf:item>
+									<xf:item>
+										<xf:label><![CDATA[게임]]></xf:label>
+										<xf:value><![CDATA[3]]></xf:value>
+									</xf:item>
+								</xf:choices>
+							</xf:select>
+							<xf:select1 allOption="" appearance="minimal" chooseOption="true" direction="auto" disabled="false"
+								disabledClass="w2selectbox_disabled" displayMode="label" id="ui_group_select" style="width: 100px;height: 22px;" submenuSize="auto"
+								class="dm" chooseOptionLabel="">
+								<xf:choices>
+									<xf:item>
+										<xf:label><![CDATA[수신]]></xf:label>
+										<xf:value><![CDATA[Y]]></xf:value>
+									</xf:item>
+									<xf:item>
+										<xf:label><![CDATA[비수신]]></xf:label>
+										<xf:value><![CDATA[N]]></xf:value>
+									</xf:item>
+								</xf:choices>
+							</xf:select1>
+							<xf:trigger type="button" style="width: 80px;height: 23px;" id="" class="dm">
+								<xf:label><![CDATA[Trigger]]></xf:label>
+							</xf:trigger>
+							<w2:span class="dm" id="" label="Span" style=""></w2:span>
+							<w2:textbox label="TextBox" style="display: inline-block;;" id="" class="dm"></w2:textbox>
+						</xf:group>
+					</xf:group>
+				</xf:group>
+				<xf:group id="" style="width:400px;min-height: 240px;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02" label="TableLayout"></w2:textbox>
+					<xf:group style="" id="" class="dp">
+						<xf:group style="" id="" class="tar dmb">
+							<xf:trigger ev:onclick="edu.ui_btn_tableInit_onclick" style="width: 100px;height: 23px;" id="ui_btn_tableInit"
+								type="button">
+								<xf:label><![CDATA[입력 초기화]]></xf:label>
+							</xf:trigger>
+						</xf:group>
+						<xf:group style="" id="" class="">
+							<xf:group tagname="table" style="width:100%;height: 0;" id="ui_table" class="w2tb">
+								<w2:attributes>
+									<w2:summary></w2:summary>
+								</w2:attributes>
+								<xf:group tagname="colgroup">
+									<xf:group tagname="col" style="width:25%;"></xf:group>
+									<xf:group tagname="col" style=""></xf:group>
+								</xf:group>
+								<xf:group tagname="tr">
+									<xf:group tagname="th" style="" class="w2tb_th">이름</xf:group>
+									<xf:group tagname="td" style="" class="w2tb_td">
+										<xf:input style="width: 144px;height: 21px;" id="ui_table_input"></xf:input>
+									</xf:group>
+								</xf:group>
+								<xf:group tagname="tr">
+									<xf:group tagname="th" style="" class="w2tb_th">성별</xf:group>
+									<xf:group tagname="td" style="" class="w2tb_td">
+										<xf:select1 appearance="full" style="width: 150px;height: 21px;" id="" rows="" cols="2"
+											selectedIndex="0">
+											<xf:choices>
+												<xf:item>
+													<xf:label><![CDATA[남]]></xf:label>
+													<xf:value><![CDATA[M]]></xf:value>
+												</xf:item>
+												<xf:item>
+													<xf:label><![CDATA[여]]></xf:label>
+													<xf:value><![CDATA[F]]></xf:value>
+												</xf:item>
+											</xf:choices>
+										</xf:select1>
+									</xf:group>
+								</xf:group>
+								<xf:group tagname="tr">
+									<xf:group tagname="th" style="" class="w2tb_th">취미</xf:group>
+									<xf:group tagname="td" style="" class="w2tb_td">
+										<xf:select appearance="full" style="width:200px;height: 21px;" id="" selectedindex="2" rows=""
+											cols="3">
+											<xf:choices>
+												<xf:item>
+													<xf:label><![CDATA[여행]]></xf:label>
+													<xf:value><![CDATA[1]]></xf:value>
+												</xf:item>
+												<xf:item>
+													<xf:label><![CDATA[사진촬영]]></xf:label>
+													<xf:value><![CDATA[2]]></xf:value>
+												</xf:item>
+												<xf:item>
+													<xf:label><![CDATA[게임]]></xf:label>
+													<xf:value><![CDATA[3]]></xf:value>
+												</xf:item>
+											</xf:choices>
+										</xf:select>
+									</xf:group>
+								</xf:group>
+								<xf:group tagname="tr" style="">
+									<xf:group tagname="th" class="w2tb_th">SMS수신</xf:group>
+									<xf:group tagname="td" class="w2tb_td">
+										<xf:select1 submenuSize="auto" appearance="minimal" disabledClass="w2selectbox_disabled"
+											chooseOption="true" style="width: 148px;height: 21px;" disabled="false" id="ui_table_select" allOption="" displayMode="label"
+											direction="auto" chooseOptionLabel="">
+											<xf:choices>
+												<xf:item>
+													<xf:label><![CDATA[수신]]></xf:label>
+													<xf:value><![CDATA[Y]]></xf:value>
+												</xf:item>
+												<xf:item>
+													<xf:label><![CDATA[비수신]]></xf:label>
+													<xf:value><![CDATA[N]]></xf:value>
+												</xf:item>
+											</xf:choices>
+										</xf:select1>
+									</xf:group>
+								</xf:group>
+								<xf:group tagname="tr" style="height:30px;">
+									<xf:group tagname="th" class="w2tb_th">비고</xf:group>
+									<xf:group tagname="td" class="w2tb_td">
+										<xf:textarea style="width:96%;height: 38px;" id="ui_table_textarea"></xf:textarea>
+									</xf:group>
+								</xf:group>
+							</xf:group>
+						</xf:group>
+					</xf:group>
+				</xf:group>
+				<xf:group id="" style="overflow:hidden;" class="dmr fl">
+					<xf:group id="" style="float:left;width:120px;min-height: 245px;" class="section dmr dmb">
+						<w2:textbox id="" style="" class="contTitle02" label="Repeat"></w2:textbox>
+						<xf:group style="" id="" class="dp">
+							<xf:repeat nodeset="data:listData" autoCount="true" style="" id="ui_repeat">
+								<xf:group style="" id="ui_repeat_group" class="dmb">
+									<w2:span ref="label" style="padding: 0px 3px;" label="" id="ui_repeat_span" class="dmr"></w2:span>
+									<xf:input ref="value" style="width: 50px;height: 22px;" id="ui_repeat_input"></xf:input>
+								</xf:group>
+							</xf:repeat>
+						</xf:group>
+					</xf:group>
+
+					<xf:group id="" style="float:left;width:150px;min-height: 245px;" class="section dmb">
+						<w2:textbox id="" style="" class="contTitle02" label="Generator"></w2:textbox>
+						<xf:group id="" style="text-align:right;padding:6px;">
+							<xf:trigger id="trigger5" type="button" style="padding:4px;width:80px;" ev:onclick="edu.trigger5_onclick">
+								<xf:label>자녀 추가</xf:label>
+							</xf:trigger>
+						</xf:group>
+						<w2:generator id="generator1" style="padding:6px;overflow-y: auto;max-height: 150px;">
+							<xf:group id="gen_group4" style="" class="dmb">
+								<w2:span label="" style="padding: 0px 3px;" id="gen_textbox2" class="dmr"></w2:span>
+								<xf:input id="gen_input1" ref="" style="width: 45px;height: 22px;" class="dmr"></xf:input>
+								<xf:trigger id="trigger6" type="button" style="width:20px;height: 22px;"
+									ev:onclick="edu.trigger6_onclick">
+									<xf:label>X</xf:label>
+								</xf:trigger>
+							</xf:group>
+						</w2:generator>
+					</xf:group>
+				</xf:group>
+
+				<xf:group id="" style="width:115px;min-height: 245px;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" label="SlideHide" class="contTitle02"></w2:textbox>
+					<xf:group style="" id="" class="dp">
+						<xf:group style="" id="" class="tar dmb">
+							<xf:trigger ev:onclick="edu.ui_btn_slideHide_onclick" style="width: 80px;height: 23px;" id="ui_btn_slideHide"
+								type="button">
+								<xf:label><![CDATA[Show/Hide]]></xf:label>
+							</xf:trigger>
+						</xf:group>
+						<w2:slideHide showSize="15" moveSize="" firstStatus="slide" slideDirection="left"
+							style="position:relative;height:160px;border:1px solid #ccc;" id="ui_slideHide" hideEvent="" slideEvent="">
+							<xf:group style="margin-left: 15px;" id="" class="">
+								<xf:group style="" id="" class="dp">
+									<xf:input style="height: 22px;width:100%;" id="" placeholder="검색어"></xf:input>
+								</xf:group>
+								<w2:textbox style="color:#bbb;font-weight:bold;border-top:1px solid #ccc;border-bottom:4px double #ccc;"
+									id="" label="북마크" class="dp">
+								</w2:textbox>
+							</xf:group>
+							<xf:group ev:onclick="edu.ui_btn_slideHide_onclick"
+								style="position:absolute;top:0px;left:0px;height:100%;width: 15px;background-color: #bbb;" id="" class="">
+							</xf:group>
+
+
+
+
+						</w2:slideHide>
+					</xf:group>
+				</xf:group>
+
+				<xf:group id="" style="width:400px;min-height: 245px;" class="section dmb dmr fl">
+					<w2:textbox id="" style="" class="contTitle02" label="Switch"></w2:textbox>
+					<xf:group id="" style="overflow:hidden;padding:6px;" class="dmb">
+						<xf:trigger type="" id="ui_btn001" style="width: 40px;height: 23px;float:left;"
+							ev:onclick="edu.fn_switchMoveToLeft">
+							<xf:label><![CDATA[이전]]></xf:label>
+						</xf:trigger>
+						<xf:trigger id="" style="width: 40px;height: 23px;float:right;" type="" ev:onclick="edu.fn_switchMoveToRight">
+							<xf:label><![CDATA[다음]]></xf:label>
+						</xf:trigger>
+					</xf:group>
+					<xf:switch id="switch2" caseClass="" style="position:relative;height:150px;margin:0px 10px;" motionDisplay="true"
+						rotation="true" class="" slide="true">
+						<xf:case id="case2" style="position:absolute;width:99%;height:98%;border:1px solid steelblue;" class="">
+							<xf:group id="group6" style="margin-top:10px;padding:0px 10px;" class="">
+								<w2:textbox id="textbox3" style="padding:0px 10px;text-align:center;" label="화면1"></w2:textbox>
+								<xf:trigger id="trigger3" style="float:right;width: 40px;height: 21px;" type="button"
+									ev:onclick="edu.fn_switchMoveToRight">
+									<xf:label>다음</xf:label>
+								</xf:trigger>
+							</xf:group>
+						</xf:case>
+						<xf:case id="case3" style="position:absolute;width:99%;height:98%;border:1px solid olive;" class="">
+							<xf:group id="group6_case3" style="margin-top:10px;padding:0px 10px;" class="">
+								<w2:textbox id="textbox3_case2" style="padding:0px 10px;text-align:center;" label="화면2"></w2:textbox>
+								<xf:trigger id="trigger3_case3" style="float:left;width: 40px;height: 21px;" type="button"
+									ev:onclick="edu.fn_switchMoveToLeft">
+									<xf:label>이전</xf:label>
+								</xf:trigger>
+								<xf:trigger id="trigger4_case3" style="float:right;width: 40px;height: 21px;" type="button"
+									ev:onclick="edu.fn_switchMoveToRight">
+									<xf:label>다음</xf:label>
+								</xf:trigger>
+							</xf:group>
+						</xf:case>
+						<xf:case id="case4" style="position:absolute;width:99%;height:98%;border:1px solid orange;" class="">
+							<xf:group id="group6_case4" style="margin-top:10px;padding:0px 10px;" class="">
+								<w2:textbox id="textbox3_case4" style="padding:0px 10px;text-align:center;" label="화면3"></w2:textbox>
+								<xf:trigger id="trigger3_case4" style="float:left;width: 40px;height: 21px;" type="button"
+									ev:onclick="edu.fn_switchMoveToLeft">
+									<xf:label>이전</xf:label>
+								</xf:trigger>
+							</xf:group>
+						</xf:case>
+					</xf:switch>
+				</xf:group>
+				<xf:group class="section dmb dmr fl" id="" style="width:400px;min-height: 245px;position: relative;">
+					<w2:textbox class="contTitle02" id="" label="Accordion" style=""></w2:textbox>
+					<w2:accordion class="ofh" collapseAll="" collapsible="true" id="" selectedPanel="panels1"
+						style="position: absolute;left:10px;right:10px;bottom:10px;top:40px;border-style: none;">
+						<w2:panels class="" id="panels1" style="">
+							<w2:panelTitle class="" id="panelTitle2" label="사용자 정보" style=""></w2:panelTitle>
+							<w2:panelContent class="" id="panelContent2" style="">
+								<xf:group class="" id="" style="padding: 10px;">
+									<xf:group class="w2tb" id="" style="width:100%;" tagname="table">
+										<w2:attributes>
+											<w2:summary></w2:summary>
+										</w2:attributes>
+										<xf:group tagname="caption"></xf:group>
+										<xf:group tagname="colgroup">
+											<xf:group style="width:100px;" tagname="col"></xf:group>
+											<xf:group style="" tagname="col"></xf:group>
+										</xf:group>
+										<xf:group style="" tagname="tr">
+											<xf:group class="w2tb_th" style="" tagname="th">
+												이름
+												<w2:attributes>
+													<w2:scope>row</w2:scope>
+												</w2:attributes>
+											</xf:group>
+											<xf:group class="w2tb_td" style="" tagname="td">
+												<xf:input adjustMaxLength="false" id="" initValue="WebSquare"
+													style="width: 144px;height: 21px;">
+												</xf:input>
+											</xf:group>
+										</xf:group>
+										<xf:group style="" tagname="tr">
+											<xf:group class="w2tb_th" style="" tagname="th">
+												이메일
+												<w2:attributes>
+													<w2:scope>row</w2:scope>
+												</w2:attributes>
+											</xf:group>
+											<xf:group class="w2tb_td" style="" tagname="td">edu@inswave.com</xf:group>
+										</xf:group>
+										<xf:group style="" tagname="tr">
+											<xf:group class="w2tb_th" tagname="th">
+												연락처
+												<w2:attributes>
+													<w2:scope>row</w2:scope>
+												</w2:attributes>
+											</xf:group>
+											<xf:group class="w2tb_td" tagname="td">
+												02-2082-1439
+												<w2:attributes></w2:attributes>
+											</xf:group>
+										</xf:group>
+									</xf:group>
+								</xf:group>
+							</w2:panelContent>
+						</w2:panels>
+						<w2:panels class="" id="panels3" style="">
+							<w2:panelTitle class="" id="panelTitle3" label="계좌 정보" style=""></w2:panelTitle>
+							<w2:panelContent class="" id="panelContent3" style="">
+								<xf:group class="" id="" style="padding: 10px;">
+									<xf:group class="w2tb" id="" style="width:100%;" tagname="table">
+										<w2:attributes>
+											<w2:summary></w2:summary>
+										</w2:attributes>
+										<xf:group tagname="caption"></xf:group>
+										<xf:group tagname="colgroup">
+											<xf:group style="width:100px;" tagname="col"></xf:group>
+											<xf:group style="" tagname="col"></xf:group>
+										</xf:group>
+										<xf:group style="" tagname="tr">
+											<xf:group class="w2tb_th" style="" tagname="th">
+												은행명
+												<w2:attributes>
+													<w2:scope>row</w2:scope>
+												</w2:attributes>
+											</xf:group>
+											<xf:group class="w2tb_td" style="" tagname="td">
+												<xf:input adjustMaxLength="false" id="" initValue="InswaveSystems"
+													style="width: 144px;height: 21px;">
+												</xf:input>
+											</xf:group>
+										</xf:group>
+										<xf:group style="" tagname="tr">
+											<xf:group class="w2tb_th" style="" tagname="th">
+												계좌번호
+												<w2:attributes>
+													<w2:scope>row</w2:scope>
+												</w2:attributes>
+											</xf:group>
+											<xf:group class="w2tb_td" style="" tagname="td">
+												<xf:input adjustMaxLength="false" id="" initValue="012486486"
+													style="width: 144px;height: 21px;">
+												</xf:input>
+											</xf:group>
+										</xf:group>
+										<xf:group style="" tagname="tr">
+											<xf:group class="w2tb_th" tagname="th">
+												소유주
+												<w2:attributes>
+													<w2:scope>row</w2:scope>
+												</w2:attributes>
+											</xf:group>
+											<xf:group class="w2tb_td" tagname="td">
+												<w2:attributes></w2:attributes>
+												<xf:input adjustMaxLength="false" id="" initValue="WebSquare"
+													style="width: 144px;height: 21px;">
+												</xf:input>
+											</xf:group>
+										</xf:group>
+									</xf:group>
+								</xf:group>
+							</w2:panelContent>
+						</w2:panels>
+						<w2:panels class="" id="panels4" style="">
+							<w2:panelTitle class="" id="panelTitle4" label="마케팅 수신 정보" style=""></w2:panelTitle>
+							<w2:panelContent class="" id="panelContent4" style="">
+								<xf:group class="" id="" style="padding: 10px;">
+									<xf:group class="w2tb" id="" style="width:100%;" tagname="table">
+										<w2:attributes>
+											<w2:summary></w2:summary>
+										</w2:attributes>
+										<xf:group tagname="caption"></xf:group>
+										<xf:group tagname="colgroup">
+											<xf:group style="width:100px;" tagname="col"></xf:group>
+											<xf:group style="" tagname="col"></xf:group>
+										</xf:group>
+										<xf:group style="" tagname="tr">
+											<xf:group class="w2tb_th" style="" tagname="th">
+												SMS&amp;nbsp;수신
+												<w2:attributes>
+													<w2:scope>row</w2:scope>
+												</w2:attributes>
+											</xf:group>
+											<xf:group class="w2tb_td" style="" tagname="td">
+												<xf:select1 appearance="full" cols="" id="" ref="" rows="1" selectedIndex="1"
+													style="min-width: 150px;">
+													<xf:choices>
+														<xf:item>
+															<xf:label><![CDATA[Y]]></xf:label>
+															<xf:value><![CDATA[Y]]></xf:value>
+														</xf:item>
+														<xf:item>
+															<xf:label><![CDATA[N]]></xf:label>
+															<xf:value><![CDATA[N]]></xf:value>
+														</xf:item>
+													</xf:choices>
+												</xf:select1>
+											</xf:group>
+										</xf:group>
+										<xf:group style="" tagname="tr">
+											<xf:group class="w2tb_th" style="" tagname="th">
+												이메일&amp;nbsp;수신
+												<w2:attributes>
+													<w2:scope>row</w2:scope>
+												</w2:attributes>
+											</xf:group>
+											<xf:group class="w2tb_td" style="" tagname="td">
+												<xf:select1 appearance="full" cols="" id="" ref="" rows="1" selectedIndex="0"
+													style="min-width: 150px;">
+													<xf:choices>
+														<xf:item>
+															<xf:label><![CDATA[Y]]></xf:label>
+															<xf:value><![CDATA[Y]]></xf:value>
+														</xf:item>
+														<xf:item>
+															<xf:label><![CDATA[N]]></xf:label>
+															<xf:value><![CDATA[N]]></xf:value>
+														</xf:item>
+													</xf:choices>
+												</xf:select1>
+											</xf:group>
+										</xf:group>
+										<xf:group style="" tagname="tr">
+											<xf:group class="w2tb_th" tagname="th">
+												전화&amp;nbsp;수신
+												<w2:attributes>
+													<w2:scope>row</w2:scope>
+												</w2:attributes>
+											</xf:group>
+											<xf:group class="w2tb_td" tagname="td">
+												<w2:attributes></w2:attributes>
+												<xf:select1 appearance="full" cols="" id="" ref="" rows="1" selectedIndex="1"
+													style="min-width: 150px;">
+													<xf:choices>
+														<xf:item>
+															<xf:label><![CDATA[Y]]></xf:label>
+															<xf:value><![CDATA[Y]]></xf:value>
+														</xf:item>
+														<xf:item>
+															<xf:label><![CDATA[N]]></xf:label>
+															<xf:value><![CDATA[N]]></xf:value>
+														</xf:item>
+													</xf:choices>
+												</xf:select1>
+											</xf:group>
+										</xf:group>
+									</xf:group>
+								</xf:group>
+							</w2:panelContent>
+						</w2:panels>
+					</w2:accordion>
+				</xf:group>
+
+				<xf:group class="section fl dmb dmr" id="" style="">
+					<w2:textbox class="contTitle02" id="" label="IFrame" style=""></w2:textbox>
+					<w2:iframe id="" src="/sample/compList/05_frameSrc.xml" style="height:70px;width: 383px;margin:6px 9px;"></w2:iframe>
+				</xf:group>
+				<xf:group class="section fl dmb dmr" id="" style="">
+					<w2:textbox class="contTitle02" id="" label="WFrame" style=""></w2:textbox>
+					<w2:wframe id="" src="/sample/compList/05_frameSrc.xml" style="height:70px;width: 383px;margin:6px 9px;"></w2:wframe>
+				</xf:group>
+				<xf:group id="" style="clear:both;" class="section dmb dmr">
+					<w2:textbox id="" style="" class="contTitle02 dmb" label="TabControl"></w2:textbox>
+					<xf:group id="" style="" class="dp tar">
+						<xf:trigger id="trigger4" style="width: 80px;height: 23px;" ev:onclick="edu.trigger4_onclick" type="button">
+							<xf:label>탭추가</xf:label>
+						</xf:trigger>
+					</xf:group>
+					<w2:tabControl id="tabControl1" style="height:230px;margin:12px;" closable="true" confirmTrueAction="exist"
+						useConfirmMessage="false" confirmFalseAction="new" useTabKeyOnly="true" alwaysDraw="false" tabScroll="true">
+						<w2:tabs id="tabs1" style="width:100px;height:30px;" label="tabControl" disabled="false"></w2:tabs>
+						<w2:content id="content1" frameMode="" style="height:200px;" src="" alwaysDraw="false">
+							<xf:group id="" style="" class="dp">
+								<w2:textbox id="" style="border-left: 10px solid #B0C4DE;background-color: #eee;" class="dp dmb"
+									label="안내">
+								</w2:textbox>
+								<w2:textbox label="Content 영역안에 컴포넌트를 배치" id="" style=""></w2:textbox>
+							</xf:group>
+						</w2:content>
+					</w2:tabControl>
+				</xf:group>
+
+				<xf:group id="grp_windowContainerBox" style="" class="section dmb dmr">
+					<w2:textbox id="" style="" class="contTitle02 dmb" label="WindowContainer"></w2:textbox>
+					<xf:group id="" style="" class="dp dmb tar">
+						<xf:trigger class="dmr" ev:onclick="edu.btn_AddWinContent01_onclick" id="btn_AddWinContent01"
+							style="width: 80px;height: 23px;" type="button">
+							<xf:label><![CDATA[추가1]]></xf:label>
+						</xf:trigger>
+						<xf:trigger class="dmr" id="btn_AddWinContent02" style="width: 80px;height: 23px;" type="button"
+							ev:onclick="edu.btn_AddWinContent02_onclick">
+							<xf:label><![CDATA[추가2]]></xf:label>
+						</xf:trigger>
+					</xf:group>
+					<xf:group id="" style="" class="dp">
+						<w2:windowContainer id="windowContainer1" spaIframeMinSize="2"
+							style="height:470px;position: relative;margin: 0px auto;border: 1px solid #b0b0b0;" useStatusMsg="true" windowMaxNum=""
+							tooltipDisplay="true" spaIframeMaxSize="2" class="" useCloseButton="false" statusMsg="">
+							<w2:windowToolbar>
+								<w2:nameLayer></w2:nameLayer>
+								<w2:controlIconLayer>
+									<w2:controlIcon></w2:controlIcon>
+									<w2:controlIcon></w2:controlIcon>
+									<w2:controlIcon></w2:controlIcon>
+									<w2:controlIcon></w2:controlIcon>
+									<w2:controlIcon></w2:controlIcon>
+								</w2:controlIconLayer>
+								<w2:selectedNameLayer></w2:selectedNameLayer>
+							</w2:windowToolbar>
+						</w2:windowContainer>
+					</xf:group>
+				</xf:group>
+			</xf:group>
+
+		</xf:group>
+	</body>
+</html>

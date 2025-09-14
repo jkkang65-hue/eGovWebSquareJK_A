@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HTML</title>
+<link rel="stylesheet" type="text/css" href="common.css">
+<style type="text/css">
+	.lbl01{
+		color:steelblue;
+	}
+</style>
+<script type="text/javascript" src="common.js"></script>
+<script type="text/javascript">
+	var tmpObj = {};
+	
+	tmpObj.fn_submit = function(){
+		var tmpObj = document.getElementById("ui_name");
+		var tmpValue = tmpObj.value;
+		if(confirm(tmpValue+"로 검색하시겠습니까?")){
+			document.getElementById("frm01").submit();
+		}
+	};
+	
+	tmpObj.fn_init = function(){
+		var tmpObj = document.getElementById("ui_name");
+		tmpObj.value = "HTML Test"
+	};
+	
+	window.onload = tmpObj.fn_init;
+</script>
+</head>
+<body>
+	<form id="frm01" name="frm01" action="/search/codeSearch.do" method="post" >
+		<div style="padding:10px;" class="">
+			<label for="ui_name" class="lbl01" >검색어 : </label>
+			<input id="ui_name" name="searchKey" type="text">
+			<input name="searchType" type="hidden" value="C001">
+			<input type="button" value="click" class="lbl01" onclick="javascript:tmpObj.fn_submit()">
+		</div>
+	</form>
+</body>
+</html>

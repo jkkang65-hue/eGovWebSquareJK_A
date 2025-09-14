@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:ev="http://www.w3.org/2001/xml-events"
+    xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+    <head>
+    	<w2:type>DEFAULT</w2:type>
+        <w2:buildDate/>
+        <xf:model>
+            <xf:instance>
+                <data xmlns=""/>
+            </xf:instance>
+            <w2:dataCollection baseNode="map">
+            </w2:dataCollection>
+            <w2:workflowCollection>
+            </w2:workflowCollection>
+        </xf:model>
+        <script type="text/javascript" lazy="false"><![CDATA[
+        ]]></script>
+    </head>
+    <body>
+    	<xf:group class="head" id=""
+    		style="position:relative;height:59px;border-bottom:1px solid #b0b0b0;">
+    		<w2:span class="logo" id="" label=" "
+    			style="margin-top: 8px;">
+    		</w2:span>
+    		<w2:textbox id="" label="이 페이지에 적용된 CSS는 IE8 이상부터 지원됩니다."
+    			style="position:absolute;right:10px;top:8px;">
+    		</w2:textbox>
+    	</xf:group>
+    </body>
+</html>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/ws5/css/mainLayout.css" type="text/css"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:w2="http://www.inswave.com/websquare"
+	xmlns:xf="http://www.w3.org/2002/xforms">
+	<head><w2:type>DEFAULT</w2:type>
+		<title>WebSquare Sample</title>
+		<w2:buildDate />
+		<xf:model>
+			<xf:instance>
+				<data xmlns=""></data>
+			</xf:instance>
+			<xf:submission id="sub_compList" ref="" target="data:json,dc_compList" action="/sample/compList/data/listData.json" method="post"
+				mediatype="application/json" encoding="UTF-8" mode="asynchronous" processMsg="" ev:submitdone="edu.sub_compList_submitdone" instance="" replace="" errorHandler="" customHandler="" ev:submit="" ev:submiterror="">
+			</xf:submission>
+			<w2:dataCollection>
+				<w2:dataList id="dc_compList" baseNode="list" style="" repeatNode="map" valueAttribute="">
+					<w2:columnInfo>
+						<w2:column id="label" name="label" dataType="text"></w2:column>
+						<w2:column id="webPath" name="webPath" dataType="text"></w2:column>
+						<w2:column id="icon" name="icon" dataType="text"></w2:column>
+						<w2:column id="key" name="key" dataType="text"></w2:column>
+						<w2:column id="depth" name="depth" dataType="text"></w2:column>
+						<w2:column id="parent" name="parent" dataType="text"></w2:column>
+					</w2:columnInfo>
+				</w2:dataList>
+			</w2:dataCollection>
+		</xf:model>
+		<script type="javascript" lazy="false"><![CDATA[
+	var eduObj = {};
+
+	//add tab
+	eduObj.fn_addTabContent = function(tabKey, tabNm, tabUrl, naviTitle) {
+		var tmpTabIdx = tabControl1.getTabIndex(tabKey);
+		var maxTabCount = 10;
+		var curTabCount = tabControl1.getTabCount();
+
+		if (curTabCount == maxTabCount) {
+			if (tmpTabIdx != null) {
+				tabControl1.setSelectedTabIndex(tmpTabIdx);
+			} else {
+				if (confirm("최대 창은 " + maxTabCount
+						+ "개까지 입니다.\n모든 창을 닫고 다시 여시겠습니까?")) {
+					for (var i = 0; i < maxTabCount; i++)
+						tabControl1.deleteTab(0);
+				} else {
+					return;
+				}
+			}
+		}
+
+		var tabOptions = {
+			label : tabNm,
+			closable : true,
+			openAction : "select"
+		};
+
+		var contentsOptions = {
+			frameMode : "iframe",
+			src : tabUrl + "&compNm=" + tabNm
+		};
+
+		tabControl1.addTab(tabKey, tabOptions, contentsOptions);
+
+		//선택한 tab 활성화.
+		tabControl1.setSelectedTabIndex(tabControl1.getTabIndex(tabKey));
+
+	};
+
+	// 토글형 메뉴 셋팅
+	eduObj.fn_setToggleMenu = function() {
+		var tmpDataArr = dc_compList.getAllJSON();
+		var tmpParentIdx = 0;
+
+		//첫번째 메뉴 셋팅
+		for (var i = 0; i < tmpDataArr.length; i++) {
+
+			var dataObj = tmpDataArr[i];
+			var menuDepth = dataObj.depth;
+			var parentKey = dataObj.key; // m1, m2
+			var tmpIdx = 0;
+
+			if (menuDepth == "1") {
+				// first generator에 컴포넌트 삽입 후, 값을 셋팅.
+				tmpParentIdx = firstMenuGen.insertChild();
+
+				var firstMenuLabel = firstMenuGen.getChild(tmpParentIdx,
+						"menu1_label");
+				firstMenuLabel.setValue(dataObj.label);
+
+				// 메뉴를 기본으로 펼쳐서 셋팅.
+				var menuGrp = firstMenuGen.getChild(tmpParentIdx,
+						"firstMenuGrp");
+				menuGrp.toggleClass("btn_01_open");
+
+			} else if (menuDepth == "2") {
+
+				var secondGen = firstMenuGen.getChild(tmpParentIdx,
+						"secondMenuGen");
+				secondGen.setUserData("menuOpenYn", "Y");
+
+				// second generator에 컴포넌트 삽입 후, 값을 셋팅.
+				tmpIdx = secondGen.insertChild();
+
+				var secondMenuLabel = secondGen.getChild(tmpIdx, "menu2_label");
+				secondMenuLabel.setValue("• " + dataObj.label);
+				secondMenuLabel.setUserData("ins_webPath", dataObj.webPath);
+				secondMenuLabel.setUserData("ins_key", dataObj.key);
+			}
+		}
+	}
+
+	// 자녀 노드 보여주기
+	eduObj.fn_clickFirstMenu = function(firstGenIdStr, secondGenIdStr,
+			menuIndex) {
+		var firstGenObj = $w.comp[firstGenIdStr];
+		var secondGenObj = firstGenObj.getChild(menuIndex, secondGenIdStr);
+		var menuGrp = firstGenObj.getChild(menuIndex, "firstMenuGrp");
+		menuGrp.toggleClass("btn_01_open");
+
+		if (secondGenObj.getUserData("menuOpenYn") == "Y") {
+			secondGenObj.hide();
+			secondGenObj.setUserData("menuOpenYn", "N");
+		} else {
+			secondGenObj.show();
+			secondGenObj.setUserData("menuOpenYn", "Y");
+		}
+	};
+
+	//left Menu에서 사용
+	eduObj.fn_slideBtnClick = function() {
+		contentGrp.toggleClass("reset");
+		leftSlideBtn.toggleClass("set_btn");
+		var img_alt = leftSlideBtn.getAlt();
+		if (img_alt == "open") {
+			slideGrp.show();
+			leftSlideBtn.setSrc("/img/btn_slide_close.png");
+			leftSlideBtn.setAlt("close");
+		} else if (img_alt == "close") {
+			slideGrp.hide();
+			leftSlideBtn.setSrc("/img/btn_slide_open.gif");
+			leftSlideBtn.setAlt("open");
+		}
+	};
+
+	edu.sub_compList_submitdone = function() {
+		eduObj.fn_setToggleMenu();
+	};
+
+	edu.onpageload = function() {
+		//leftMenuData 호출
+		$w.executeSubmission("sub_compList");
+	};
+	
+	edu.onpageunload = function() {
+		eduObj = null;
+	};
+	]]></script>
+	</head>
+	<body ev:onpageload="edu.onpageload" ev:onpageunload="edu.onpageunload">
+		<xf:group id="wrapper" class="" style="position: relative;width: 100%;height: 100%;overflow: hidden;background: #f8f8f8;">
+			<xf:group id="header" class="head"
+				style="position:absolute;top:0px;left:0px;right:0px;bottom:0px;height:50px;background-color: #59b7cf;">
+				<xf:image id="" style="position:absolute;top:5px;left:10px; height:40px; ;" src="/ws5/img/w5_logo_white.png"></xf:image>
+				<w2:textbox id="" style="position:absolute;right:10px;top:8px;" label="이 페이지는 SPA 미적용 페이지입니다."></w2:textbox>
+			</xf:group>
+			<xf:group style="position:absolute;top:50px;left:0px;right:2px;bottom:0px;" id="">
+				<w2:wframe id="leftMenuGrp" class="" src="./wf_leftMenu.xml" style="position: absolute;width:218px;left:0px;top:0px;bottom:0px;background:#fff;">
+				</w2:wframe>
+				<xf:group id="contentGrp" class="" style="position:absolute;left:219px;top:0px;bottom:0px;right:0px;">
+					<xf:group id="tabCtrlGrp" style="position:absolute;top:-28px;left:-1px;right:0px;bottom:0px;background:transparent;">
+						<w2:tabControl id="tabControl1" style="position:absolute;left:0px;right:0px;top:0px;bottom:0px;background: transparent;"
+							class="eduMainTab" tabScroll="true">
+							<script type="javascript" ev:event="onchange(tabID,idx)"><![CDATA[
+							]]></script>
+						</w2:tabControl>
+					</xf:group>
+				</xf:group>
+			</xf:group>
+		</xf:group>
+	</body>
+</html>

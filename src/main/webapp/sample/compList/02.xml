@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:ev="http://www.w3.org/2001/xml-events"
+    xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+    <head>
+    	<w2:type>DEFAULT</w2:type>
+        <w2:buildDate/>
+        <xf:model>
+            <xf:instance>
+                <data xmlns=""/>
+            </xf:instance>
+            <w2:dataCollection baseNode="map">
+            </w2:dataCollection>
+            <w2:workflowCollection>
+            </w2:workflowCollection>
+        </xf:model>
+         <script type="text/javascript" lazy="false"><![CDATA[
+	edu.onpageload = function() {
+		edu.fn_setProgressbar();	//progressbar component
+	};
+	
+	edu.onpageunload = function() {
+		
+	};
+	
+	//change progressbar class
+	edu.fn_setProgressbar = function(progressbarClass, preProgressbarClass){
+		var prefixStr = "ui_prg0",i;
+		for(i=1;i<6;i++){
+			$w.comp[prefixStr+i].animate(0, 80, 1000, function(){});
+		}
+		
+	};
+	
+	//progressbar class selectbox
+	edu.ui_prgType_onviewchange = function(info) {
+		edu.fn_setProgressbar(info.newValue, info.oldValue);
+	};
+	
+	
+	]]></script>
+    </head>
+    <body ev:onpageload="edu.onpageload" ev:onpageunload="edu.onpageunload">
+    	<xf:group class="" id="" style="padding:10px;">
+    		<xf:group class="section_title" id="" style="padding: 10px;">
+    			<w2:textbox id=""
+    				label="폼을 구성하는 컴포넌트로, 텍스트나 이미지 출력용 컴포넌트이다.&lt;br/&gt;TextBox, Span Image, Progressbar가 해당된다.&lt;br/&gt;( source : 02.xml )" style=""
+    				tagname="">
+    			</w2:textbox>
+    		</xf:group>
+    		<xf:group id="" style="overflow:hidden;">
+    			<xf:group class="section dmb" id="" style="width:330px;overflow:hidden;">
+    				<w2:textbox class="contTitle01" id="" label="Textbox" style="width:140px;"></w2:textbox>
+    				<w2:textbox id="" label="textbox" style="width: 160px;float:left;margin-top:10px;"></w2:textbox>
+    			</xf:group>
+    			<xf:group class="section dmb" id="" style="width:330px;overflow:hidden;">
+    				<w2:textbox class="contTitle01" id="" label="Span" style="width:140px;"></w2:textbox>
+    				<w2:span id="" label="span" style="float:left;margin-top:10px;"></w2:span>
+    			</xf:group>
+    			<xf:group class="section dmb" id="" style="width:330px;overflow:hidden;">
+    				<w2:textbox class="contTitle01" id="" label="Textbox + html Tag" style="width:140px;"></w2:textbox>
+    				<w2:textbox id=""
+    					label='&lt;span style="color:steelblue; font-size:1.2em;font-weight:bold;"&gt;W&lt;/span&gt;eb&lt;span style="color:orange; font-size:1.2em;font-weight:bold;"&gt;S&lt;/span&gt;quare&lt;span style="color:#1C9682; font-size:1.2em;font-weight:bold;"&gt;5&lt;/span&gt;'
+    					style="width: 140px;float:left;margin-top:12px;">
+    				</w2:textbox>
+    			</xf:group>
+    			<xf:group class="section dmb" id="" style="width:330px;overflow:hidden;">
+    				<w2:textbox class="contTitle01" id="" label="Image" style="padding-top:20px;padding-bottom:18px;width:140px;"></w2:textbox>
+    				<xf:image id="" src="/ws5/img/w5_logo.png" style="float:left;margin-top:10px;width: 140px;height: 30px;"></xf:image>
+    			</xf:group>
+    			<xf:group class="section dmb dmr fl" id="" style="width:330px;min-height: 120px;">
+    				<w2:textbox class="contTitle02" id="" label="Progressbar" style=""></w2:textbox>
+    				<xf:group class="p10" id="" style="">
+    					<xf:group class="" id="" style="padding: 0px 20px;height: 70px;">
+    						<w2:progressbar autoClose="false" duration="1000" id="ui_prg01" max="100" min="0" progressClass="type1" step="1"
+    							style="position: relative;top:30px;height: 30px;" valueType="percent">
+    						</w2:progressbar>
+    					</xf:group>
+    					<xf:group class="" id="" style="padding: 0px 20px;height: 70px;">
+    						<w2:progressbar autoClose="false" duration="1000" id="ui_prg02" max="100" min="0" progressClass="type2" step="1"
+    							style="position: relative;top:30px;height: 30px;" valueType="percent">
+    						</w2:progressbar>
+    					</xf:group>
+    					<xf:group class="" id="" style="padding: 0px 20px;height: 70px;">
+    						<w2:progressbar autoClose="false" duration="1000" id="ui_prg03" max="100" min="0" progressClass="type4" step="1"
+    							style="position: relative;top:30px;height: 30px;" valueType="percent">
+    						</w2:progressbar>
+    					</xf:group>
+    					<xf:group class="" id="" style="padding: 0px 20px;height: 70px;">
+    						<w2:progressbar autoClose="false" duration="1000" id="ui_prg04" max="100" min="0" progressClass="type5" step="1"
+    							style="position: relative;top:30px;height: 30px;" valueType="percent">
+    						</w2:progressbar>
+    					</xf:group>
+    					<xf:group class="" id="" style="padding: 0px 20px;height: 70px;">
+    						<w2:progressbar autoClose="false" duration="1000" id="ui_prg05" max="100" min="0" progressClass="type8" step="1"
+    							style="position: relative;top:30px;height: 30px;" valueType="percent">
+    						</w2:progressbar>
+    					</xf:group>
+    				</xf:group>
+    			</xf:group>
+    		</xf:group>
+    	</xf:group>
+    </body>
+</html>

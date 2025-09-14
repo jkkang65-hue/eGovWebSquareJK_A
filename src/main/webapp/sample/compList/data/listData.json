@@ -1,0 +1,200 @@
+{
+	"dc_compList" : [ {
+		"label" : "폼 컨트롤",
+		"webPath" : "",
+		"icon" : "/img/favicon.png",
+		"key" : "m1",
+		"depth" : "1",
+		"parent" : ""
+	}, {
+		"label" : "텍스트 입력",
+		"webPath" : "01.xml",
+		"icon" : "/img/icon.png",
+		"key" : "1-1",
+		"depth" : "2",
+		"parent" : "m1"
+	}, {
+		"label" : "출력",
+		"webPath" : "02.xml",
+		"icon" : "/img/icon.png",
+		"key" : "1-2",
+		"depth" : "2",
+		"parent" : "m1"
+	}, {
+		"label" : "항목, 값 선택",
+		"webPath" : "03.xml",
+		"icon" : "/img/icon.png",
+		"key" : "1-3",
+		"depth" : "2",
+		"parent" : "m1"
+	}, {
+		"label" : "전송, 이동",
+		"webPath" : "04.xml",
+		"icon" : "/img/icon.png",
+		"key" : "1-4",
+		"depth" : "2",
+		"parent" : "m1"
+	}, {
+		"label" : "통신 모듈",
+		"webPath" : "15.xml",
+		"icon" : "/img/icon.png",
+		"key" : "1-5",
+		"depth" : "2",
+		"parent" : "m1"
+	}, {
+		"label" : "컨테이너",
+		"webPath" : "",
+		"icon" : "/img/favicon.png",
+		"key" : "m2",
+		"depth" : "1",
+		"parent" : ""
+	}, {
+		"label" : "그룹, 탭 컨트롤 등",
+		"webPath" : "05.xml",
+		"icon" : "/img/icon.png",
+		"key" : "2-1",
+		"depth" : "2",
+		"parent" : "m2"
+	}, {
+		"label" : "위젯 컨테이너",
+		"webPath" : "19.xml",
+		"icon" : "/img/icon.png",
+		"key" : "2-2",
+		"depth" : "2",
+		"parent" : "m2"
+	}, {
+		"label" : "메인 레이아웃 예시",
+		"webPath" : "16.xml",
+		"icon" : "/img/icon.png",
+		"key" : "2-3",
+		"depth" : "2",
+		"parent" : "m2"
+	}, {
+		"label" : "그리드뷰",
+		"webPath" : "",
+		"icon" : "/img/favicon.png",
+		"key" : "m3",
+		"depth" : "1",
+		"parent" : ""
+	}, {
+		"label" : "그리드뷰-컬럼 타입",
+		"webPath" : "06_01.xml",
+		"icon" : "/img/icon.png",
+		"key" : "3-1",
+		"depth" : "2",
+		"parent" : "m3"
+	}, {
+		"label" : "그리드뷰-소계/합계",
+		"webPath" : "06_02.xml",
+		"icon" : "/img/icon.png",
+		"key" : "3-2",
+		"depth" : "2",
+		"parent" : "m3"
+	}, {
+		"label" : "그리드뷰-필터",
+		"webPath" : "06_03.xml",
+		"icon" : "/img/icon.png",
+		"key" : "3-3",
+		"depth" : "2",
+		"parent" : "m3"
+	}, {
+		"label" : "그리드뷰-드래그&드롭",
+		"webPath" : "06_04.xml",
+		"icon" : "/img/icon.png",
+		"key" : "3-4",
+		"depth" : "2",
+		"parent" : "m3"
+	}, {
+		"label" : "그리드뷰-드릴다운",
+		"webPath" : "06_05.xml",
+		"icon" : "/img/icon.png",
+		"key" : "3-5",
+		"depth" : "2",
+		"parent" : "m3"
+	}, {
+		"label" : "그리드뷰-동적 소계&정렬",
+		"webPath" : "06_06.xml",
+		"icon" : "/img/icon.png",
+		"key" : "3-6",
+		"depth" : "2",
+		"parent" : "m3"
+	}, {
+		"label" : "Pivot",
+		"webPath" : "",
+		"icon" : "/img/icon.png",
+		"key" : "m9",
+		"depth" : "1",
+		"parent" : ""
+	}, {
+	}, {
+		"label" : "Pivot",
+		"webPath" : "17.xml",
+		"icon" : "/img/icon.png",
+		"key" : "9-1",
+		"depth" : "2",
+		"parent" : "m9"
+	}, {
+		"label" : "메뉴, 트리",
+		"webPath" : "",
+		"icon" : "/img/favicon.png",
+		"key" : "m4",
+		"depth" : "1",
+		"parent" : ""
+	}, {
+		"label" : "메뉴, 트리",
+		"webPath" : "07.xml",
+		"icon" : "/img/icon.png",
+		"key" : "4-1",
+		"depth" : "2",
+		"parent" : "m4"
+	}, {
+		"label" : "차트",
+		"webPath" : "",
+		"icon" : "/img/favicon.png",
+		"key" : "m5",
+		"depth" : "1",
+		"parent" : ""
+	}, {
+		"label" : "WebSquare 차트",
+		"webPath" : "08.xml",
+		"icon" : "/img/icon.png",
+		"key" : "5-1",
+		"depth" : "2",
+		"parent" : "m5"
+	}, {
+		"label" : "Fusion 차트",
+		"webPath" : "14.xml",
+		"icon" : "/img/icon.png",
+		"key" : "5-2",
+		"depth" : "2",
+		"parent" : "m5"
+	}, {
+		"label" : "기타",
+		"webPath" : "",
+		"icon" : "/img/favicon.png",
+		"key" : "m8",
+		"depth" : "1",
+		"parent" : ""
+	}, {
+		"label" : "모바일",
+		"webPath" : "10.xml",
+		"icon" : "/img/icon.png",
+		"key" : "8-2",
+		"depth" : "2",
+		"parent" : "m8"
+	}, {
+		"label" : "팝업",
+		"webPath" : "12.xml",
+		"icon" : "/img/icon.png",
+		"key" : "8-3",
+		"depth" : "2",
+		"parent" : "m8"
+	}, {
+		"label" : "HTML Tag 사용",
+		"webPath" : "13.xml",
+		"icon" : "",
+		"key" : "8-4",
+		"depth" : "2",
+		"parent" : "m8"
+	} ]
+}

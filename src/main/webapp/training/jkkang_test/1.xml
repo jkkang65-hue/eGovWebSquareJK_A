@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:ev="http://www.w3.org/2001/xml-events"
+    xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+    <head>
+    	<w2:type>DEFAULT</w2:type>
+    	<w2:buildDate />
+    	<xf:model>
+    		<xf:instance>
+    			<data xmlns="" />
+    		</xf:instance>
+    		<w2:dataCollection baseNode="map">
+    			<w2:dataMap baseNode="map" id="dc_resUserData">
+    				<w2:keyInfo>
+    					<w2:key id="name" name="name1"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="addr" name="name2"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="birthday" name="name3"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="hobby" name="name4"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="bloodType" name="name5"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="gender" name="name6"
+    						dataType="text">
+    					</w2:key>
+    				</w2:keyInfo>
+    				<w2:data use="true">
+    					<name></name>
+    					<addr><![CDATA[공덕]]></addr>
+    					<birthday><![CDATA[20020415]]></birthday>
+    					<hobby></hobby>
+    					<bloodType></bloodType>
+    					<gender></gender>
+    				</w2:data></w2:dataMap>
+    		</w2:dataCollection>
+    		<w2:workflowCollection></w2:workflowCollection>
+    	</xf:model>
+    	<style type="text/css">
+    		.edu_dmr { margin-right:6px; }
+    		.edu_dmb { margin-bottom:10px; }    	
+    	</style>
+
+
+    	<script type="text/javascript"><![CDATA[
+    		var eduObj = {};
+    		
+    		// 화면 초기 로딩시 호출
+    		eduObj.fn_init = function() {
+    			input1.setValue("websquare");
+   			
+    			inputCalendar1.setValue(dc_resUserData.get("birthday"));
+    		};	
+    	
+    		eduObj.fn_init();    		
+        ]]></script>
+    </head>
+    <body>
+    	<xf:group style="position:relative;height:400px;" id="group1"
+    		class=""><w2:textbox id="textbox1" label="컴포넌트 기본 DATA 셋팅하기" style="position:relative;margin-top:0px;" tagname="h2" class="edu_dmb"></w2:textbox><xf:group class="edu_dmb" id="group2" style="position:relative;text-align:right;padding:10px;border:1px solid olive;"><xf:trigger id="trigger1" type="button" style=";position:relative;width:80px;height:23px;"><xf:label><![CDATA[조회]]></xf:label></xf:trigger></xf:group><xf:group class="w2tb" id="table1" style="width:100.00%;" summary="" tagname="table"><xf:group tagname="colgroup"><xf:group style="width:120px;" tagname="col"></xf:group><xf:group style="" tagname="col"></xf:group></xf:group><xf:group style="height:30px;" tagname="tr"><xf:group class="w2tb_th" style="" tagname="th">이름</xf:group>
+	<xf:group class="w2tb_td" style="" tagname="td">
+		<xf:input id="input1"
+			style="position:relative;width: 144px;height: 21px;">
+		</xf:input>
+	</xf:group></xf:group><xf:group style="height:30px;" tagname="tr"><xf:group class="w2tb_th" style="" tagname="th">생년월일</xf:group>
+	<xf:group class="w2tb_td" style="" tagname="td">
+		<w2:inputCalendar footerDiv="false" id="inputCalendar1"
+			style="position:relative;width: 150px;height: 23px;margin-right:10px;" renderDiv="true"
+			focusOnDateSelect="false" calendarValueType="yearMonthDate"
+			rightAlign="false" renderType="component" class="">
+		</w2:inputCalendar>
+		<xf:trigger type="button"
+			style="position:relative;width: 80px;height: 23px;"
+			id="">
+			<xf:label><![CDATA[셋팅]]></xf:label>
+		</xf:trigger>
+	</xf:group></xf:group><xf:group style="height:30px;" tagname="tr"><xf:group class="w2tb_th" style="" tagname="th">주소</xf:group>
+	<xf:group class="w2tb_td" style="" tagname="td">
+		<xf:input id=""
+			style="position:relative;width: 144px;height: 21px;"
+			ref="data:dc_resUserData.addr">
+		</xf:input>
+		<xf:input id=""
+			style="position: relative;width: 144px;height: 21px;">
+		</xf:input>
+	</xf:group></xf:group><xf:group tagname="tr" style=""><xf:group tagname="th" class="w2tb_th">혈액형<w2:attributes><w2:scope>row</w2:scope></w2:attributes></xf:group>
+	<xf:group tagname="td" class="w2tb_td">
+		<w2:attributes></w2:attributes>
+		<xf:select1 selectedData="true" submenuSize="auto" allOption=""
+			optionOrder="false" disabled="false" id="" direction="auto"
+			chooseOption="true" displayMode="label" appearance="minimal"
+			disabledClass="w2selectbox_disabled"
+			style="position: relative;width: 148px;height: 21px;" chooseOptionLabel="선택하세요">
+			<xf:choices>
+				<xf:item>
+					<xf:label><![CDATA[A]]></xf:label>
+					<xf:value><![CDATA[A]]></xf:value>
+				</xf:item>
+				<xf:item>
+					<xf:label><![CDATA[B]]></xf:label>
+					<xf:value><![CDATA[B]]></xf:value>
+				</xf:item>
+				<xf:item>
+					<xf:label><![CDATA[AB]]></xf:label>
+					<xf:value><![CDATA[AB]]></xf:value>
+				</xf:item>
+				<xf:item>
+					<xf:label><![CDATA[O]]></xf:label>
+					<xf:value><![CDATA[O]]></xf:value>
+				</xf:item>
+			</xf:choices>
+		</xf:select1>
+	</xf:group></xf:group><xf:group tagname="tr" style=""><xf:group tagname="th" class="w2tb_th">성별<w2:attributes><w2:scope>row</w2:scope></w2:attributes></xf:group><xf:group tagname="td" class="w2tb_td"><w2:attributes></w2:attributes></xf:group></xf:group><xf:group tagname="tr" style=""><xf:group tagname="th" class="w2tb_th">취미&amp;nbsp;선택<w2:attributes><w2:scope>row</w2:scope></w2:attributes></xf:group><xf:group tagname="td" class="w2tb_td"><w2:attributes></w2:attributes></xf:group></xf:group></xf:group></xf:group>
+    </body>
+</html>

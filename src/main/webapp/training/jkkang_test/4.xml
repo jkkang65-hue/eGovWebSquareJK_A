@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:ev="http://www.w3.org/2001/xml-events"
+    xmlns:w2="http://www.inswave.com/websquare" xmlns:xf="http://www.w3.org/2002/xforms">
+    <head>
+    	<w2:type>DEFAULT</w2:type>
+    	<w2:buildDate />
+    	<xf:model>
+    		<xf:instance>
+    			<data xmlns="" />
+    		</xf:instance>
+    		<w2:dataCollection baseNode="map">
+    			<w2:dataMap baseNode="map" id="dc_resUserData">
+    				<w2:keyInfo>
+    					<w2:key id="name" name="name1"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="addr" name="name2"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="birthday" name="name3"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="hobby" name="name4"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="bloodType" name="name5"
+    						dataType="text">
+    					</w2:key>
+    					<w2:key id="gender" name="name6"
+    						dataType="text">
+    					</w2:key>
+    				</w2:keyInfo>
+    				<w2:data use="true">
+    					<name><![CDATA[강줄기]]></name>
+    					<addr><![CDATA[공덕]]></addr>
+    					<birthday><![CDATA[20020415]]></birthday>
+    					<hobby><![CDATA[여행]]></hobby>
+    					<bloodType><![CDATA[O]]></bloodType>
+    					<gender><![CDATA[M]]></gender>
+    				</w2:data>
+    			</w2:dataMap>
+    			<w2:dataList baseNode="list" repeatNode="map"
+    				id="dc_hobbyList" saveRemovedData="true">
+    				<w2:columnInfo>
+    					<w2:column id="disp" name="라벨"
+    						dataType="text">
+    					</w2:column>
+    					<w2:column id="code" name="value"
+    						dataType="text">
+    					</w2:column>
+    				</w2:columnInfo>
+    				<w2:data use="true">
+    					<w2:row>
+    						<code><![CDATA[0]]></code>
+    						<disp><![CDATA[게임]]></disp>
+    					</w2:row>
+    					<w2:row>
+    						<code><![CDATA[1]]></code>
+    						<disp><![CDATA[영화]]></disp>
+    					</w2:row>
+    					<w2:row>
+    						<code><![CDATA[2]]></code>
+    						<disp><![CDATA[여행]]></disp>
+    					</w2:row>
+    				</w2:data>
+    			</w2:dataList>
+    		</w2:dataCollection>
+    		<w2:workflowCollection></w2:workflowCollection>
+    		<xf:submission id="sub_getData"
+    			ref="data:json,dc_resUserData" target="data:json,dc_resUserData"
+    			action="/data/singleUserData.json" method="post"
+    			mediatype="application/json" encoding="UTF-8" instance=""
+    			replace="" errorHandler="" customHandler="" mode="asynchronous"
+    			processMsg="" ev:submit="" ev:submitdone="scwin.sub_getData_submitdone" ev:submiterror="scwin.sub_getData_submiterror">
+    		</xf:submission>
+    	</xf:model>
+    	<style type="text/css">
+    		.edu_dmr { margin-right:6px; }
+    		.edu_dmb { margin-bottom:10px; }    	
+    	</style>
+
+
+    	<script type="text/javascript"><![CDATA[
+    		var eduObj = {};
+    		
+    		// 화면 초기 로딩시 호출
+    		eduObj.fn_init = function() {
+    			input1.setValue("websquare");
+   			
+    			inputCalendar1.setValue(dc_resUserData.get("birthday"));
+
+	    		radio1.addItem("M", "남");
+	    		radio1.addItem("F", "여");
+    		};   		
+    		
+    		eduObj.fn_init();    		
+        
+	scwin.sub_getData_submitdone = function(e) {
+		//alert("done");
+		
+	};
+	
+	scwin.sub_getData_submiterror = function(e) {
+		alert("error");
+	};
+	
+	scwin.trigger1_onclick = function(e) {
+		$w.executeSubmission("sub_getData");
+	};
+	]]></script>
+    </head>
+    <body>
+    	<xf:group style="position:relative;height:400px;" id="group1"
+    		class="">
+    		<w2:textbox id="textbox1" label="컴포넌트 기본 DATA 셋팅하기"
+    			style="position:relative;margin-top:0px;" tagname="h2"
+    			class="edu_dmb">
+    		</w2:textbox>
+    		<xf:group class="edu_dmb" id="group2"
+    			style="position:relative;text-align:right;padding:10px;border:1px solid olive;">
+    			<xf:trigger id="trigger1" type="button"
+    				style=";position:relative;width:80px;height:23px;" ev:onclick="scwin.trigger1_onclick">
+    				<xf:label><![CDATA[조회]]></xf:label>
+    			</xf:trigger>
+    		</xf:group>
+    		<xf:group class="w2tb" id="table1" style="width:100.00%;"
+    			summary="" tagname="table">
+    			<xf:group tagname="colgroup">
+    				<xf:group style="width:120px;" tagname="col"></xf:group>
+    				<xf:group style="" tagname="col"></xf:group>
+    			</xf:group>
+    			<xf:group style="height:30px;" tagname="tr">
+    				<xf:group class="w2tb_th" style="" tagname="th">
+    					이름
+    				</xf:group>
+    				<xf:group class="w2tb_td" style="" tagname="td">
+    					<xf:input id="input1"
+    						style="position:relative;width: 144px;height: 21px;" ref="data:dc_resUserData.name">
+    					</xf:input>
+    				</xf:group>
+    			</xf:group>
+    			<xf:group style="height:30px;" tagname="tr">
+    				<xf:group class="w2tb_th" style="" tagname="th">
+    					생년월일
+    				</xf:group>
+    				<xf:group class="w2tb_td" style="" tagname="td">
+    					<w2:inputCalendar footerDiv="false"
+    						id="inputCalendar1"
+    						style="position:relative;width: 150px;height: 23px;margin-right:10px;"
+    						renderDiv="true" focusOnDateSelect="false"
+    						calendarValueType="yearMonthDate" rightAlign="false"
+    						renderType="component" class="" ref="data:dc_resUserData.birthday">
+    					</w2:inputCalendar>
+    					<xf:trigger type="button"
+    						style="position:relative;width: 80px;height: 23px;" id="">
+    						<xf:label><![CDATA[셋팅]]></xf:label>
+    					</xf:trigger>
+    				</xf:group>
+    			</xf:group>
+    			<xf:group style="height:30px;" tagname="tr">
+    				<xf:group class="w2tb_th" style="" tagname="th">
+    					주소
+    				</xf:group>
+    				<xf:group class="w2tb_td" style="" tagname="td">
+    					<xf:input id=""
+    						style="position: relative;width: 144px;height: 21px;" ref="data:dc_resUserData.addr">
+    					</xf:input>
+    				</xf:group>
+    			</xf:group>
+    			<xf:group tagname="tr" style="">
+    				<xf:group tagname="th" class="w2tb_th">
+    					혈액형
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group tagname="td" class="w2tb_td">
+    					<w2:attributes></w2:attributes>
+    					<xf:select1 selectedData="true"
+    						submenuSize="auto" allOption="" optionOrder="false"
+    						disabled="false" id="" direction="auto" chooseOption="true"
+    						displayMode="label delim value" appearance="minimal"
+    						disabledClass="w2selectbox_disabled"
+    						style="position: relative;width: 148px;height: 21px;"
+    						chooseOptionLabel="선택 하세요" delimiter="-" ref="data:dc_resUserData.bloodType">
+    						<xf:choices>
+    							<xf:item>
+    								<xf:label><![CDATA[A]]></xf:label>
+    								<xf:value><![CDATA[A]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[B]]></xf:label>
+    								<xf:value><![CDATA[B]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[AB]]></xf:label>
+    								<xf:value><![CDATA[AB]]></xf:value>
+    							</xf:item>
+    							<xf:item>
+    								<xf:label><![CDATA[O]]></xf:label>
+    								<xf:value><![CDATA[O]]></xf:value>
+    							</xf:item>
+    						</xf:choices>
+    					</xf:select1>
+    				</xf:group>
+    			</xf:group>
+    			<xf:group tagname="tr" style="">
+    				<xf:group tagname="th" class="w2tb_th">
+    					성별
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group tagname="td" class="w2tb_td">
+    					<w2:attributes></w2:attributes>
+    					<xf:select1 id="radio1" selectedIndex="-1"
+    						appearance="full"
+    						style="position: relative;width: 150px;height: 21px;" cols="2" ref="data:dc_resUserData.gender">
+    					</xf:select1>
+    				</xf:group>
+    			</xf:group>
+    			<xf:group tagname="tr" style="">
+    				<xf:group tagname="th" class="w2tb_th">
+    					취미&amp;nbsp;선택
+    					<w2:attributes>
+    						<w2:scope>row</w2:scope>
+    					</w2:attributes>
+    				</xf:group>
+    				<xf:group tagname="td" class="w2tb_td">
+    					<w2:attributes></w2:attributes>
+    					<xf:select selectedindex="-1" id="checkbox1"
+    						appearance="full"
+    						style="position: relative;width: 148px;height: 21px;" cols=""
+    						rows="1" ref="data:dc_resUserData.hobby">
+    						<xf:choices>
+    							<xf:itemset
+    								nodeset="data:dc_hobbyList">
+    								<xf:label ref="disp"></xf:label>
+    								<xf:value ref="code"></xf:value>
+    							</xf:itemset>
+    						</xf:choices>
+    					</xf:select>
+    				</xf:group>
+    			</xf:group>
+    		</xf:group>
+    	</xf:group>
+    </body>
+</html>
